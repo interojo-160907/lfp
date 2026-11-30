@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-30T15:09:54+09:00",
-  "sourceSignature": "53bfaae1ed9cd11cdabd828d0bd6a8520ccb3d795b1d4522ce8bd69fb5133c07",
-  "productSourceCount": 1805,
-  "bomSourceCount": 30174,
-  "activePProductCount": 1805,
+  "generatedAt": "2026-12-01T07:10:55+09:00",
+  "sourceSignature": "252cc7b972f9823db61fbd5de65b1e5e61fa0c558b93727241dac0ecff8b0626",
+  "productSourceCount": 1811,
+  "bomSourceCount": 30202,
+  "activePProductCount": 1811,
   "productApiFilterApplied": true,
   "bomApiFilterApplied": false,
   "bomApiFilterReason": "BOM API supports exact gd_cd only; P-prefix + level-1 BS lidding filters are applied locally",
   "storageScope": "active P-code + level-1 active BS lidding only",
-  "mappingCount": 1719,
-  "mappedProductCount": 1719,
-  "liddingCodeCount": 250,
-  "specificationVersionCount": 250,
-  "unmappedProductCount": 86,
+  "mappingCount": 1723,
+  "mappedProductCount": 1723,
+  "liddingCodeCount": 251,
+  "specificationVersionCount": 251,
+  "unmappedProductCount": 88,
   "rows": [
     {
       "productCode": "P0001",
@@ -7445,6 +7445,50 @@
       "liddingCode": "BS0377",
       "liddingName": "알루미늄리드지 (국문 Clalen D_Ash brown_55% (축고정)_tw)",
       "liddingSpecification": "BS0377-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P1358",
+      "productName": "T-Garden D_Nyan GRAY_55% UV 14.5",
+      "liddingCode": "BS0378",
+      "liddingName": "알루미늄리드지 (T-Garden_1D 55% Cat Lens 리드지)",
+      "liddingSpecification": "BS0378-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P1359",
+      "productName": "T-Garden D_Nyan BLUE_55% UV 14.5",
+      "liddingCode": "BS0378",
+      "liddingName": "알루미늄리드지 (T-Garden_1D 55% Cat Lens 리드지)",
+      "liddingSpecification": "BS0378-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P1360",
+      "productName": "T-Garden D_Nyan YELLOW_55% UV 14.5",
+      "liddingCode": "BS0378",
+      "liddingName": "알루미늄리드지 (T-Garden_1D 55% Cat Lens 리드지)",
+      "liddingSpecification": "BS0378-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P1361",
+      "productName": "T-Garden D_Nyan RED_55% UV 14.5",
+      "liddingCode": "BS0378",
+      "liddingName": "알루미늄리드지 (T-Garden_1D 55% Cat Lens 리드지)",
+      "liddingSpecification": "BS0378-001",
       "requirementQty": 1,
       "bomLevel": 1,
       "statusCode": "S",
@@ -18924,5 +18968,5 @@
       "useYn": "Y"
     }
   ],
-  "changed": false
+  "changed": true
 }

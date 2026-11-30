@@ -1,16 +1,10 @@
 {
-  "collectedAt": "2026-11-30T15:10:10+09:00",
-  "queryDate": "2026-11-30 15:10",
-  "dateFrom": "2026-09-30",
-  "dateTo": "2026-11-30",
+  "collectedAt": "2026-12-01T07:11:00+09:00",
+  "queryDate": "2026-12-01 07:10",
+  "dateFrom": "2026-10-01",
+  "dateTo": "2026-12-01",
   "historyWindow": "recent two months",
   "excludedRows": [
-    {
-      "itemCode": "BS0378",
-      "specification": "BS0378-001",
-      "documentNo": "PO-2611270014",
-      "reason": "재고/BOM의 품목·규격과 미연결"
-    },
     {
       "itemCode": "BS0367",
       "specification": "BS0367-001",
@@ -26,18 +20,18 @@
     "orders": "itm_cd=BS, open_only=1"
   },
   "requestSourceRowCount": 3,
-  "purchaseOrderSourceRowCount": 48,
+  "purchaseOrderSourceRowCount": 44,
   "matchedLiddingRequestRows": 1,
-  "matchedLiddingPurchaseOrderRows": 25,
+  "matchedLiddingPurchaseOrderRows": 22,
   "openLiddingItemCount": 20,
   "inboundWaitItemCount": 19,
   "purchaseWaitItemCount": 1,
-  "inboundWaitTotal": 14163757,
+  "inboundWaitTotal": 13624757,
   "purchaseWaitTotal": 100000,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
-  "includedMissingRequestNoRows": 6,
-  "includedMissingRequestNoQty": 5544360,
+  "includedMissingRequestNoRows": 4,
+  "includedMissingRequestNoQty": 4807360,
   "formula": {
     "inboundWait": "sum(rem_qty) where stat_bc_nm in (발주, 납품진행), regardless of req_no or rmks",
     "purchaseWait": "sum(not_inqty) where stat_bc_nm in (의뢰, 완료)",
@@ -53,7 +47,7 @@
     "purchaseWaitTotalReconciled": true,
     "matchingBasis": "inventory or BOM: item_code + specification",
     "bomOnlyMatchedRequestRows": 0,
-    "bomOnlyMatchedPurchaseOrderRows": 3
+    "bomOnlyMatchedPurchaseOrderRows": 4
   },
   "items": [
     {
@@ -160,42 +154,6 @@
           "receivedQty": 0,
           "inboundWaitQty": 30000,
           "orderStatus": "납품진행",
-          "supplierName": "피앤피 주식회사"
-        }
-      ]
-    },
-    {
-      "requestQty": 0,
-      "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 0,
-      "purchaseOrderQty": 646000,
-      "provisionalReceiptQty": 0,
-      "receivedQty": 0,
-      "inboundWaitQty": 646000,
-      "pendingApprovalQty": 0,
-      "pendingRequests": [],
-      "itemCode": "BS0053",
-      "itemName": "알루미늄리드지 (국내/중국 1-Day Soft)_무광 코팅",
-      "specification": "BS0053-002",
-      "openRequestCount": 0,
-      "openPurchaseOrderCount": 1,
-      "nextRequestedDeliveryDate": null,
-      "nextOrderDeliveryDate": "2026-11-30",
-      "nextDeliveryDate": "2026-11-30",
-      "requests": [],
-      "purchaseOrders": [
-        {
-          "purchaseOrderNo": "PO-2611300005",
-          "purchaseOrderSeq": 3,
-          "purchaseOrderDate": "2026-11-30",
-          "requestNo": "",
-          "requestSeq": null,
-          "deliveryDate": "2026-11-30",
-          "purchaseOrderQty": 646000,
-          "provisionalReceiptQty": 0,
-          "receivedQty": 0,
-          "inboundWaitQty": 646000,
-          "orderStatus": "발주",
           "supplierName": "피앤피 주식회사"
         }
       ]
@@ -623,36 +581,22 @@
       "requestQty": 0,
       "requestPurchaseOrderQty": 0,
       "purchaseWaitQty": 0,
-      "purchaseOrderQty": 114000,
+      "purchaseOrderQty": 57000,
       "provisionalReceiptQty": 0,
       "receivedQty": 0,
-      "inboundWaitQty": 114000,
+      "inboundWaitQty": 57000,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
       "itemCode": "BS0356",
       "itemName": "알루미늄리드지 (PIA_1D 55% 리본 렌즈 리드지)",
       "specification": "BS0356-001",
       "openRequestCount": 0,
-      "openPurchaseOrderCount": 2,
+      "openPurchaseOrderCount": 1,
       "nextRequestedDeliveryDate": null,
-      "nextOrderDeliveryDate": "2026-11-27",
-      "nextDeliveryDate": "2026-11-27",
+      "nextOrderDeliveryDate": "2026-11-30",
+      "nextDeliveryDate": "2026-11-30",
       "requests": [],
       "purchaseOrders": [
-        {
-          "purchaseOrderNo": "PO-2611270006",
-          "purchaseOrderSeq": 1,
-          "purchaseOrderDate": "2026-11-27",
-          "requestNo": "",
-          "requestSeq": null,
-          "deliveryDate": "2026-11-27",
-          "purchaseOrderQty": 57000,
-          "provisionalReceiptQty": 0,
-          "receivedQty": 0,
-          "inboundWaitQty": 57000,
-          "orderStatus": "발주",
-          "supplierName": "피앤피 주식회사"
-        },
         {
           "purchaseOrderNo": "PO-2611300005",
           "purchaseOrderSeq": 2,
@@ -673,36 +617,22 @@
       "requestQty": 0,
       "requestPurchaseOrderQty": 0,
       "purchaseWaitQty": 0,
-      "purchaseOrderQty": 1086000,
-      "provisionalReceiptQty": 48000,
-      "receivedQty": 48000,
-      "inboundWaitQty": 1038000,
+      "purchaseOrderQty": 36000,
+      "provisionalReceiptQty": 34000,
+      "receivedQty": 0,
+      "inboundWaitQty": 2000,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
       "itemCode": "BS0365",
       "itemName": "알루미늄리드지 (Clalen O2O2 Color 1Day Multifocal)",
       "specification": "BS0365-001",
       "openRequestCount": 0,
-      "openPurchaseOrderCount": 3,
+      "openPurchaseOrderCount": 1,
       "nextRequestedDeliveryDate": null,
-      "nextOrderDeliveryDate": "2026-11-13",
-      "nextDeliveryDate": "2026-11-13",
+      "nextOrderDeliveryDate": "2026-11-30",
+      "nextDeliveryDate": "2026-11-30",
       "requests": [],
       "purchaseOrders": [
-        {
-          "purchaseOrderNo": "PO-2611100023",
-          "purchaseOrderSeq": 1,
-          "purchaseOrderDate": "2026-11-10",
-          "requestNo": "PR-2611090004",
-          "requestSeq": 1,
-          "deliveryDate": "2026-11-13",
-          "purchaseOrderQty": 50000,
-          "provisionalReceiptQty": 48000,
-          "receivedQty": 48000,
-          "inboundWaitQty": 2000,
-          "orderStatus": "납품진행",
-          "supplierName": "피앤피 주식회사"
-        },
         {
           "purchaseOrderNo": "PO-2611300005",
           "purchaseOrderSeq": 1,
@@ -711,24 +641,10 @@
           "requestSeq": null,
           "deliveryDate": "2026-11-30",
           "purchaseOrderQty": 36000,
-          "provisionalReceiptQty": 0,
+          "provisionalReceiptQty": 34000,
           "receivedQty": 0,
-          "inboundWaitQty": 36000,
-          "orderStatus": "발주",
-          "supplierName": "피앤피 주식회사"
-        },
-        {
-          "purchaseOrderNo": "PO-2611240007",
-          "purchaseOrderSeq": 1,
-          "purchaseOrderDate": "2026-11-24",
-          "requestNo": "PR-2611240006",
-          "requestSeq": 1,
-          "deliveryDate": "2026-12-03",
-          "purchaseOrderQty": 1000000,
-          "provisionalReceiptQty": 0,
-          "receivedQty": 0,
-          "inboundWaitQty": 1000000,
-          "orderStatus": "발주",
+          "inboundWaitQty": 2000,
+          "orderStatus": "납품진행",
           "supplierName": "피앤피 주식회사"
         }
       ]
@@ -802,6 +718,42 @@
           "inboundWaitQty": 500000,
           "orderStatus": "발주",
           "supplierName": "주식회사 삼영특수인쇄"
+        }
+      ]
+    },
+    {
+      "requestQty": 0,
+      "requestPurchaseOrderQty": 0,
+      "purchaseWaitQty": 0,
+      "purchaseOrderQty": 1200000,
+      "provisionalReceiptQty": 0,
+      "receivedQty": 0,
+      "inboundWaitQty": 1200000,
+      "pendingApprovalQty": 0,
+      "pendingRequests": [],
+      "itemCode": "BS0378",
+      "itemName": "알루미늄리드지 (T-Garden_1D 55% Cat Lens 리드지)",
+      "specification": "BS0378-001",
+      "openRequestCount": 0,
+      "openPurchaseOrderCount": 1,
+      "nextRequestedDeliveryDate": null,
+      "nextOrderDeliveryDate": "2026-12-09",
+      "nextDeliveryDate": "2026-12-09",
+      "requests": [],
+      "purchaseOrders": [
+        {
+          "purchaseOrderNo": "PO-2611270014",
+          "purchaseOrderSeq": 2,
+          "purchaseOrderDate": "2026-11-27",
+          "requestNo": "PR-2611270003",
+          "requestSeq": 2,
+          "deliveryDate": "2026-12-09",
+          "purchaseOrderQty": 1200000,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 1200000,
+          "orderStatus": "발주",
+          "supplierName": "피앤피 주식회사"
         }
       ]
     },
