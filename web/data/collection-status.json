@@ -1,13 +1,15 @@
 {
   "lastCollection": {
-    "at": "2026-11-30T08:00:46+09:00",
-    "scope": "production",
+    "at": "2026-11-30T15:08:15+09:00",
+    "scope": "inventory",
     "mode": "manual",
-    "reason": "manual_production",
+    "reason": "manual_inventory",
     "status": "success",
     "files": [
+      "bom-product-lidding.json",
       "dashboard-snapshot.json",
-      "lidding-production-usage.json"
+      "lidding-inventory.json",
+      "lidding-purchase-inbound.json"
     ]
   },
   "lastRegularCollection": {
@@ -25,42 +27,19 @@
     ]
   },
   "lastManualCollection": {
-    "at": "2026-11-30T08:00:46+09:00",
-    "scope": "production",
+    "at": "2026-11-30T15:08:15+09:00",
+    "scope": "inventory",
     "mode": "manual",
-    "reason": "manual_production",
+    "reason": "manual_inventory",
     "status": "success",
     "files": [
+      "bom-product-lidding.json",
       "dashboard-snapshot.json",
-      "lidding-production-usage.json"
+      "lidding-inventory.json",
+      "lidding-purchase-inbound.json"
     ]
   },
   "history": [
-    {
-      "at": "2026-11-28T08:01:13+09:00",
-      "scope": "production",
-      "mode": "manual",
-      "reason": "manual_production",
-      "status": "success",
-      "files": [
-        "dashboard-snapshot.json",
-        "lidding-production-usage.json"
-      ]
-    },
-    {
-      "at": "2026-11-28T14:45:09+09:00",
-      "scope": "all",
-      "mode": "regular",
-      "reason": "aps_changed",
-      "status": "success",
-      "files": [
-        "aps-lidding-requirement.json",
-        "bom-product-lidding.json",
-        "dashboard-snapshot.json",
-        "lidding-inventory.json",
-        "lidding-purchase-inbound.json"
-      ]
-    },
     {
       "at": "2026-11-29T06:45:48+09:00",
       "scope": "support",
@@ -149,6 +128,19 @@
       "files": [
         "dashboard-snapshot.json",
         "lidding-production-usage.json"
+      ]
+    },
+    {
+      "at": "2026-11-30T15:08:15+09:00",
+      "scope": "inventory",
+      "mode": "manual",
+      "reason": "manual_inventory",
+      "status": "success",
+      "files": [
+        "bom-product-lidding.json",
+        "dashboard-snapshot.json",
+        "lidding-inventory.json",
+        "lidding-purchase-inbound.json"
       ]
     }
   ]
