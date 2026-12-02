@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-02T16:19:36+09:00",
-  "queryDate": "2026-12-02 16:19",
-  "dateFrom": "2026-10-02",
-  "dateTo": "2026-12-02",
+  "collectedAt": "2026-12-03T06:46:47+09:00",
+  "queryDate": "2026-12-03 06:46",
+  "dateFrom": "2026-10-03",
+  "dateTo": "2026-12-03",
   "historyWindow": "recent two months",
   "excludedRows": [
     {
@@ -26,7 +26,7 @@
   "openLiddingItemCount": 19,
   "inboundWaitItemCount": 18,
   "purchaseWaitItemCount": 2,
-  "inboundWaitTotal": 8917397,
+  "inboundWaitTotal": 8817397,
   "purchaseWaitTotal": 2100000,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
@@ -671,9 +671,9 @@
       "requestPurchaseOrderQty": 0,
       "purchaseWaitQty": 0,
       "purchaseOrderQty": 500000,
-      "provisionalReceiptQty": 0,
+      "provisionalReceiptQty": 100000,
       "receivedQty": 0,
-      "inboundWaitQty": 500000,
+      "inboundWaitQty": 400000,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
       "itemCode": "BS0369",
@@ -694,10 +694,10 @@
           "requestSeq": 1,
           "deliveryDate": "2026-12-04",
           "purchaseOrderQty": 500000,
-          "provisionalReceiptQty": 0,
+          "provisionalReceiptQty": 100000,
           "receivedQty": 0,
-          "inboundWaitQty": 500000,
-          "orderStatus": "발주",
+          "inboundWaitQty": 400000,
+          "orderStatus": "납품진행",
           "supplierName": "주식회사 삼영특수인쇄"
         }
       ]
