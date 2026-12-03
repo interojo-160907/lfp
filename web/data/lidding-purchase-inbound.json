@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-03T14:13:12+09:00",
-  "queryDate": "2026-12-03 14:13",
+  "collectedAt": "2026-12-03T14:45:17+09:00",
+  "queryDate": "2026-12-03 14:45",
   "dateFrom": "2026-10-03",
   "dateTo": "2026-12-03",
   "historyWindow": "recent two months",
@@ -14,20 +14,20 @@
       "reason": "유효 미납 발주 아님"
     }
   ],
-  "pendingApprovalTotal": 0,
+  "pendingApprovalTotal": 4500000,
   "apiFilters": {
     "requests": "itm_cd=BS, not_ordered=1",
     "orders": "itm_cd=BS, open_only=1"
   },
-  "requestSourceRowCount": 4,
+  "requestSourceRowCount": 7,
   "purchaseOrderSourceRowCount": 39,
-  "matchedLiddingRequestRows": 2,
+  "matchedLiddingRequestRows": 5,
   "matchedLiddingPurchaseOrderRows": 20,
   "openLiddingItemCount": 18,
   "inboundWaitItemCount": 17,
-  "purchaseWaitItemCount": 2,
+  "purchaseWaitItemCount": 4,
   "inboundWaitTotal": 7225397,
-  "purchaseWaitTotal": 2100000,
+  "purchaseWaitTotal": 6600000,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
   "includedMissingRequestNoRows": 3,
@@ -245,24 +245,56 @@
       ]
     },
     {
-      "requestQty": 0,
+      "requestQty": 4000000,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 0,
+      "purchaseWaitQty": 4000000,
       "purchaseOrderQty": 4000000,
       "provisionalReceiptQty": 1390500,
       "receivedQty": 1390500,
       "inboundWaitQty": 2609500,
-      "pendingApprovalQty": 0,
-      "pendingRequests": [],
+      "pendingApprovalQty": 4000000,
+      "pendingRequests": [
+        {
+          "requestNo": "PR-2612030006",
+          "requestSeq": 2,
+          "quantity": 2000000,
+          "status": "기안"
+        },
+        {
+          "requestNo": "PR-2612030006",
+          "requestSeq": 3,
+          "quantity": 2000000,
+          "status": "기안"
+        }
+      ],
       "itemCode": "BS0073",
       "itemName": "알루미늄리드지 (일본 PIA 1day 55%)_유광 코팅",
       "specification": "BS0073-002",
-      "openRequestCount": 0,
+      "openRequestCount": 2,
       "openPurchaseOrderCount": 2,
-      "nextRequestedDeliveryDate": null,
+      "nextRequestedDeliveryDate": "2026-12-21",
       "nextOrderDeliveryDate": "2026-12-03",
       "nextDeliveryDate": "2026-12-03",
-      "requests": [],
+      "requests": [
+        {
+          "requestNo": "PR-2612030006",
+          "requestSeq": 2,
+          "requestDate": "2026-12-03",
+          "requestedDeliveryDate": "2026-12-21",
+          "requestQty": 2000000,
+          "purchaseOrderQty": 0,
+          "purchaseWaitQty": 2000000
+        },
+        {
+          "requestNo": "PR-2612030006",
+          "requestSeq": 3,
+          "requestDate": "2026-12-03",
+          "requestedDeliveryDate": "2027-01-06",
+          "requestQty": 2000000,
+          "purchaseOrderQty": 0,
+          "purchaseWaitQty": 2000000
+        }
+      ],
       "purchaseOrders": [
         {
           "purchaseOrderNo": "PO-2611110005",
@@ -403,24 +435,41 @@
       ]
     },
     {
-      "requestQty": 0,
+      "requestQty": 500000,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 0,
+      "purchaseWaitQty": 500000,
       "purchaseOrderQty": 300000,
       "provisionalReceiptQty": 0,
       "receivedQty": 0,
       "inboundWaitQty": 300000,
-      "pendingApprovalQty": 0,
-      "pendingRequests": [],
+      "pendingApprovalQty": 500000,
+      "pendingRequests": [
+        {
+          "requestNo": "PR-2612030006",
+          "requestSeq": 1,
+          "quantity": 500000,
+          "status": "기안"
+        }
+      ],
       "itemCode": "BS0261",
       "itemName": "알루미늄리드지 (PIA_1D 55% Resay 리드지)",
       "specification": "BS0261-001",
-      "openRequestCount": 0,
+      "openRequestCount": 1,
       "openPurchaseOrderCount": 1,
-      "nextRequestedDeliveryDate": null,
+      "nextRequestedDeliveryDate": "2026-12-18",
       "nextOrderDeliveryDate": "2026-11-17",
       "nextDeliveryDate": "2026-11-17",
-      "requests": [],
+      "requests": [
+        {
+          "requestNo": "PR-2612030006",
+          "requestSeq": 1,
+          "requestDate": "2026-12-03",
+          "requestedDeliveryDate": "2026-12-18",
+          "requestQty": 500000,
+          "purchaseOrderQty": 0,
+          "purchaseWaitQty": 500000
+        }
+      ],
       "purchaseOrders": [
         {
           "purchaseOrderNo": "PO-2611050005",
