@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-03T07:13:47+09:00",
-  "queryDate": "2026-12-03 07:13",
+  "collectedAt": "2026-12-03T14:13:12+09:00",
+  "queryDate": "2026-12-03 14:13",
   "dateFrom": "2026-10-03",
   "dateTo": "2026-12-03",
   "historyWindow": "recent two months",
@@ -14,19 +14,19 @@
       "reason": "유효 미납 발주 아님"
     }
   ],
-  "pendingApprovalTotal": 2000000,
+  "pendingApprovalTotal": 0,
   "apiFilters": {
     "requests": "itm_cd=BS, not_ordered=1",
     "orders": "itm_cd=BS, open_only=1"
   },
   "requestSourceRowCount": 4,
-  "purchaseOrderSourceRowCount": 41,
+  "purchaseOrderSourceRowCount": 39,
   "matchedLiddingRequestRows": 2,
-  "matchedLiddingPurchaseOrderRows": 21,
-  "openLiddingItemCount": 19,
-  "inboundWaitItemCount": 18,
+  "matchedLiddingPurchaseOrderRows": 20,
+  "openLiddingItemCount": 18,
+  "inboundWaitItemCount": 17,
   "purchaseWaitItemCount": 2,
-  "inboundWaitTotal": 8817397,
+  "inboundWaitTotal": 7225397,
   "purchaseWaitTotal": 2100000,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
@@ -47,7 +47,7 @@
     "purchaseWaitTotalReconciled": true,
     "matchingBasis": "inventory or BOM: item_code + specification",
     "bomOnlyMatchedRequestRows": 0,
-    "bomOnlyMatchedPurchaseOrderRows": 4
+    "bomOnlyMatchedPurchaseOrderRows": 3
   },
   "items": [
     {
@@ -446,15 +446,8 @@
       "provisionalReceiptQty": 1123103,
       "receivedQty": 1123103,
       "inboundWaitQty": 876897,
-      "pendingApprovalQty": 2000000,
-      "pendingRequests": [
-        {
-          "requestNo": "PR-2612010001",
-          "requestSeq": 1,
-          "quantity": 2000000,
-          "status": "기안"
-        }
-      ],
+      "pendingApprovalQty": 0,
+      "pendingRequests": [],
       "itemCode": "BS0333",
       "itemName": "알루미늄리드지 (Monthly_무지) (80mm)",
       "specification": "BS0333-001",
@@ -670,46 +663,10 @@
       "requestQty": 0,
       "requestPurchaseOrderQty": 0,
       "purchaseWaitQty": 0,
-      "purchaseOrderQty": 500000,
-      "provisionalReceiptQty": 100000,
-      "receivedQty": 0,
-      "inboundWaitQty": 400000,
-      "pendingApprovalQty": 0,
-      "pendingRequests": [],
-      "itemCode": "BS0369",
-      "itemName": "알루미늄리드지 (브라질 1dayBLISTER SIHY 45 A MONTHLY)",
-      "specification": "BS0369-001",
-      "openRequestCount": 0,
-      "openPurchaseOrderCount": 1,
-      "nextRequestedDeliveryDate": null,
-      "nextOrderDeliveryDate": "2026-12-04",
-      "nextDeliveryDate": "2026-12-04",
-      "requests": [],
-      "purchaseOrders": [
-        {
-          "purchaseOrderNo": "PO-2611200011",
-          "purchaseOrderSeq": 1,
-          "purchaseOrderDate": "2026-11-20",
-          "requestNo": "PR-2611200002",
-          "requestSeq": 1,
-          "deliveryDate": "2026-12-04",
-          "purchaseOrderQty": 500000,
-          "provisionalReceiptQty": 100000,
-          "receivedQty": 0,
-          "inboundWaitQty": 400000,
-          "orderStatus": "납품진행",
-          "supplierName": "주식회사 삼영특수인쇄"
-        }
-      ]
-    },
-    {
-      "requestQty": 0,
-      "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 0,
       "purchaseOrderQty": 1200000,
-      "provisionalReceiptQty": 0,
+      "provisionalReceiptQty": 1192000,
       "receivedQty": 0,
-      "inboundWaitQty": 1200000,
+      "inboundWaitQty": 8000,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
       "itemCode": "BS0378",
@@ -730,10 +687,10 @@
           "requestSeq": 2,
           "deliveryDate": "2026-12-09",
           "purchaseOrderQty": 1200000,
-          "provisionalReceiptQty": 0,
+          "provisionalReceiptQty": 1192000,
           "receivedQty": 0,
-          "inboundWaitQty": 1200000,
-          "orderStatus": "발주",
+          "inboundWaitQty": 8000,
+          "orderStatus": "납품진행",
           "supplierName": "피앤피 주식회사"
         }
       ]
