@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-08T15:22:53+09:00",
-  "sourceSignature": "1ca53d0ac63cca7cd6a90455b5b6058e036876e27be8327999cba5d0421dd538",
+  "generatedAt": "2026-12-09T07:11:51+09:00",
+  "sourceSignature": "42b18a2837d00e56c3774adc5a2cf65eb20c73984faa3c8ccca1a1624cfe9cbd",
   "productSourceCount": 1815,
-  "bomSourceCount": 30504,
+  "bomSourceCount": 30562,
   "activePProductCount": 1815,
   "productApiFilterApplied": true,
   "bomApiFilterApplied": false,
   "bomApiFilterReason": "BOM API supports exact gd_cd only; P-prefix + level-1 BS lidding filters are applied locally",
   "storageScope": "active P-code + level-1 active BS lidding only",
-  "mappingCount": 1730,
-  "mappedProductCount": 1730,
+  "mappingCount": 1732,
+  "mappedProductCount": 1732,
   "liddingCodeCount": 252,
   "specificationVersionCount": 252,
-  "unmappedProductCount": 85,
+  "unmappedProductCount": 83,
   "rows": [
     {
       "productCode": "P0001",
@@ -7489,6 +7489,28 @@
       "liddingCode": "BS0378",
       "liddingName": "알루미늄리드지 (T-Garden_1D 55% Cat Lens 리드지)",
       "liddingSpecification": "BS0378-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P1362",
+      "productName": "PIA D_CHARMY CAT_55% UV 15.0",
+      "liddingCode": "BS0261",
+      "liddingName": "알루미늄리드지 (PIA_1D 55% Resay 리드지)",
+      "liddingSpecification": "BS0261-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P1363",
+      "productName": "PIA D_SILVER WOLF_55% UV 15.0",
+      "liddingCode": "BS0261",
+      "liddingName": "알루미늄리드지 (PIA_1D 55% Resay 리드지)",
+      "liddingSpecification": "BS0261-001",
       "requirementQty": 1,
       "bomLevel": 1,
       "statusCode": "S",
@@ -19045,5 +19067,5 @@
       "useYn": "Y"
     }
   ],
-  "changed": false
+  "changed": true
 }

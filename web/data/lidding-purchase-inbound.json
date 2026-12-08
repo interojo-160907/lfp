@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-08T15:22:59+09:00",
-  "queryDate": "2026-12-08 15:22",
-  "dateFrom": "2026-10-08",
-  "dateTo": "2026-12-08",
+  "collectedAt": "2026-12-09T07:11:57+09:00",
+  "queryDate": "2026-12-09 07:12",
+  "dateFrom": "2026-10-09",
+  "dateTo": "2026-12-09",
   "historyWindow": "recent two months",
   "excludedRows": [
     {
@@ -14,24 +14,24 @@
       "reason": "유효 미납 발주 아님"
     }
   ],
-  "pendingApprovalTotal": 4800000,
+  "pendingApprovalTotal": 0,
   "apiFilters": {
     "requests": "itm_cd=BS, not_ordered=1",
     "orders": "itm_cd=BS, open_only=1"
   },
-  "requestSourceRowCount": 7,
-  "purchaseOrderSourceRowCount": 37,
-  "matchedLiddingRequestRows": 4,
-  "matchedLiddingPurchaseOrderRows": 22,
-  "openLiddingItemCount": 18,
-  "inboundWaitItemCount": 15,
-  "purchaseWaitItemCount": 4,
-  "inboundWaitTotal": 10335027,
-  "purchaseWaitTotal": 4900000,
+  "requestSourceRowCount": 4,
+  "purchaseOrderSourceRowCount": 38,
+  "matchedLiddingRequestRows": 1,
+  "matchedLiddingPurchaseOrderRows": 23,
+  "openLiddingItemCount": 17,
+  "inboundWaitItemCount": 16,
+  "purchaseWaitItemCount": 1,
+  "inboundWaitTotal": 15010397,
+  "purchaseWaitTotal": 100000,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
-  "includedMissingRequestNoRows": 4,
-  "includedMissingRequestNoQty": 139830,
+  "includedMissingRequestNoRows": 3,
+  "includedMissingRequestNoQty": 100000,
   "formula": {
     "inboundWait": "sum(rem_qty) where stat_bc_nm in (발주, 납품진행), regardless of req_no or rmks",
     "purchaseWait": "sum(not_inqty) where stat_bc_nm in (의뢰, 완료)",
@@ -123,42 +123,40 @@
       ]
     },
     {
-      "requestQty": 2000000,
+      "requestQty": 0,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 2000000,
-      "purchaseOrderQty": 0,
+      "purchaseWaitQty": 0,
+      "purchaseOrderQty": 2000000,
       "provisionalReceiptQty": 0,
       "receivedQty": 0,
-      "inboundWaitQty": 0,
-      "pendingApprovalQty": 2000000,
-      "pendingRequests": [
-        {
-          "requestNo": "PR-2612080003",
-          "requestSeq": 1,
-          "quantity": 2000000,
-          "status": "기안"
-        }
-      ],
+      "inboundWaitQty": 2000000,
+      "pendingApprovalQty": 0,
+      "pendingRequests": [],
       "itemCode": "BS0054",
       "itemName": "알루미늄리드지 (국내/중국 원데이_아이리스)_무광 코팅",
       "specification": "BS0054-003",
-      "openRequestCount": 1,
-      "openPurchaseOrderCount": 0,
-      "nextRequestedDeliveryDate": "2026-12-15",
-      "nextOrderDeliveryDate": null,
+      "openRequestCount": 0,
+      "openPurchaseOrderCount": 1,
+      "nextRequestedDeliveryDate": null,
+      "nextOrderDeliveryDate": "2026-12-15",
       "nextDeliveryDate": "2026-12-15",
-      "requests": [
+      "requests": [],
+      "purchaseOrders": [
         {
+          "purchaseOrderNo": "PO-2612080013",
+          "purchaseOrderSeq": 1,
+          "purchaseOrderDate": "2026-12-08",
           "requestNo": "PR-2612080003",
           "requestSeq": 1,
-          "requestDate": "2026-12-08",
-          "requestedDeliveryDate": "2026-12-15",
-          "requestQty": 2000000,
-          "purchaseOrderQty": 0,
-          "purchaseWaitQty": 2000000
+          "deliveryDate": "2026-12-15",
+          "purchaseOrderQty": 2000000,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 2000000,
+          "orderStatus": "발주",
+          "supplierName": "피앤피 주식회사"
         }
-      ],
-      "purchaseOrders": []
+      ]
     },
     {
       "requestQty": 0,
@@ -383,41 +381,24 @@
       ]
     },
     {
-      "requestQty": 1200000,
+      "requestQty": 0,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 1200000,
-      "purchaseOrderQty": 800000,
+      "purchaseWaitQty": 0,
+      "purchaseOrderQty": 2000000,
       "provisionalReceiptQty": 0,
       "receivedQty": 0,
-      "inboundWaitQty": 800000,
-      "pendingApprovalQty": 1200000,
-      "pendingRequests": [
-        {
-          "requestNo": "PR-2612080003",
-          "requestSeq": 3,
-          "quantity": 1200000,
-          "status": "기안"
-        }
-      ],
+      "inboundWaitQty": 2000000,
+      "pendingApprovalQty": 0,
+      "pendingRequests": [],
       "itemCode": "BS0261",
       "itemName": "알루미늄리드지 (PIA_1D 55% Resay 리드지)",
       "specification": "BS0261-001",
-      "openRequestCount": 1,
-      "openPurchaseOrderCount": 2,
-      "nextRequestedDeliveryDate": "2026-12-21",
+      "openRequestCount": 0,
+      "openPurchaseOrderCount": 3,
+      "nextRequestedDeliveryDate": null,
       "nextOrderDeliveryDate": "2026-11-17",
       "nextDeliveryDate": "2026-11-17",
-      "requests": [
-        {
-          "requestNo": "PR-2612080003",
-          "requestSeq": 3,
-          "requestDate": "2026-12-08",
-          "requestedDeliveryDate": "2026-12-21",
-          "requestQty": 1200000,
-          "purchaseOrderQty": 0,
-          "purchaseWaitQty": 1200000
-        }
-      ],
+      "requests": [],
       "purchaseOrders": [
         {
           "purchaseOrderNo": "PO-2611050005",
@@ -444,6 +425,20 @@
           "provisionalReceiptQty": 0,
           "receivedQty": 0,
           "inboundWaitQty": 500000,
+          "orderStatus": "발주",
+          "supplierName": "피앤피 주식회사"
+        },
+        {
+          "purchaseOrderNo": "PO-2612080013",
+          "purchaseOrderSeq": 3,
+          "purchaseOrderDate": "2026-12-08",
+          "requestNo": "PR-2612080003",
+          "requestSeq": 3,
+          "deliveryDate": "2026-12-21",
+          "purchaseOrderQty": 1200000,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 1200000,
           "orderStatus": "발주",
           "supplierName": "피앤피 주식회사"
         }
@@ -675,42 +670,40 @@
       ]
     },
     {
-      "requestQty": 1600000,
+      "requestQty": 0,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 1600000,
-      "purchaseOrderQty": 0,
+      "purchaseWaitQty": 0,
+      "purchaseOrderQty": 1600000,
       "provisionalReceiptQty": 0,
       "receivedQty": 0,
-      "inboundWaitQty": 0,
-      "pendingApprovalQty": 1600000,
-      "pendingRequests": [
-        {
-          "requestNo": "PR-2612080003",
-          "requestSeq": 2,
-          "quantity": 1600000,
-          "status": "기안"
-        }
-      ],
+      "inboundWaitQty": 1600000,
+      "pendingApprovalQty": 0,
+      "pendingRequests": [],
       "itemCode": "BS0372",
       "itemName": "알루미늄리드지 (PIA_1D 55% MARUMEE 리드지)",
       "specification": "BS0372-001",
-      "openRequestCount": 1,
-      "openPurchaseOrderCount": 0,
-      "nextRequestedDeliveryDate": "2026-12-18",
-      "nextOrderDeliveryDate": null,
+      "openRequestCount": 0,
+      "openPurchaseOrderCount": 1,
+      "nextRequestedDeliveryDate": null,
+      "nextOrderDeliveryDate": "2026-12-18",
       "nextDeliveryDate": "2026-12-18",
-      "requests": [
+      "requests": [],
+      "purchaseOrders": [
         {
+          "purchaseOrderNo": "PO-2612080013",
+          "purchaseOrderSeq": 2,
+          "purchaseOrderDate": "2026-12-08",
           "requestNo": "PR-2612080003",
           "requestSeq": 2,
-          "requestDate": "2026-12-08",
-          "requestedDeliveryDate": "2026-12-18",
-          "requestQty": 1600000,
-          "purchaseOrderQty": 0,
-          "purchaseWaitQty": 1600000
+          "deliveryDate": "2026-12-18",
+          "purchaseOrderQty": 1600000,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 1600000,
+          "orderStatus": "발주",
+          "supplierName": "피앤피 주식회사"
         }
-      ],
-      "purchaseOrders": []
+      ]
     },
     {
       "requestQty": 0,
@@ -744,56 +737,6 @@
           "receivedQty": 1192000,
           "inboundWaitQty": 8000,
           "orderStatus": "납품진행",
-          "supplierName": "피앤피 주식회사"
-        }
-      ]
-    },
-    {
-      "requestQty": 0,
-      "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 0,
-      "purchaseOrderQty": 239830,
-      "provisionalReceiptQty": 115200,
-      "receivedQty": 0,
-      "inboundWaitQty": 124630,
-      "pendingApprovalQty": 0,
-      "pendingRequests": [],
-      "itemCode": "BS0381",
-      "itemName": "알루미늄리드지 (한국_하파크리스틴(1M)핑크 리드지)_14.5_유광코팅",
-      "specification": "BS0381-001",
-      "openRequestCount": 0,
-      "openPurchaseOrderCount": 2,
-      "nextRequestedDeliveryDate": null,
-      "nextOrderDeliveryDate": "2026-12-03",
-      "nextDeliveryDate": "2026-12-03",
-      "requests": [],
-      "purchaseOrders": [
-        {
-          "purchaseOrderNo": "PO-2611270014",
-          "purchaseOrderSeq": 1,
-          "purchaseOrderDate": "2026-11-27",
-          "requestNo": "PR-2611270003",
-          "requestSeq": 1,
-          "deliveryDate": "2026-12-03",
-          "purchaseOrderQty": 200000,
-          "provisionalReceiptQty": 115200,
-          "receivedQty": 0,
-          "inboundWaitQty": 84800,
-          "orderStatus": "납품진행",
-          "supplierName": "피앤피 주식회사"
-        },
-        {
-          "purchaseOrderNo": "PO-2612080011",
-          "purchaseOrderSeq": 1,
-          "purchaseOrderDate": "2026-12-08",
-          "requestNo": "",
-          "requestSeq": null,
-          "deliveryDate": "2026-12-31",
-          "purchaseOrderQty": 39830,
-          "provisionalReceiptQty": 0,
-          "receivedQty": 0,
-          "inboundWaitQty": 39830,
-          "orderStatus": "발주",
           "supplierName": "피앤피 주식회사"
         }
       ]
