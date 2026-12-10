@@ -1,25 +1,21 @@
 {
-  "generatedAt": "2026-12-10T08:01:10+09:00",
-  "dateFrom": "2026-12-03",
-  "dateTo": "2026-12-09",
+  "generatedAt": "2026-12-11T08:01:06+09:00",
+  "dateFrom": "2026-12-04",
+  "dateTo": "2026-12-10",
   "dayCount": 7,
   "processCode": "55",
   "apiProcessFilterApplied": true,
   "apiProcessFilterReason": "gong_cd=55 verified against every returned row; P-code rows are also validated locally",
   "quantityField": "job_qty",
   "quantityLabel": "지시수량",
-  "sourceRefreshedAt": "2026-12-10T08:01:28",
-  "sourceRowCount": 4668,
-  "filteredSourceRowCount": 4668,
-  "sourceInstructionQty": 8703901,
-  "mappedSourceInstructionQty": 8690325,
-  "liddingUsageTotal": 8690325,
-  "liddingUsageCount": 63,
+  "sourceRefreshedAt": "2026-12-11T08:01:54",
+  "sourceRowCount": 4630,
+  "filteredSourceRowCount": 4630,
+  "sourceInstructionQty": 8610408,
+  "mappedSourceInstructionQty": 8602075,
+  "liddingUsageTotal": 8602075,
+  "liddingUsageCount": 65,
   "unmatchedPCodes": [
-    {
-      "productCode": "P1104",
-      "instructionQty": 1896
-    },
     {
       "productCode": "P1125",
       "instructionQty": 3967
@@ -30,7 +26,7 @@
     },
     {
       "productCode": "P1200",
-      "instructionQty": 3447
+      "instructionQty": 2100
     },
     {
       "productCode": "P1400",
@@ -38,7 +34,7 @@
     },
     {
       "productCode": "P4117",
-      "instructionQty": 2365
+      "instructionQty": 365
     }
   ],
   "formula": {
@@ -56,15 +52,11 @@
       "itemCode": "BS0005",
       "itemName": "알루미늄리드지 (Monthly_무지)",
       "specification": "BS0005-002",
-      "totalUsageQty": 778374,
-      "averageDailyUsage": 111196.28571428571,
+      "totalUsageQty": 775023,
+      "averageDailyUsage": 110717.57142857143,
       "dayCount": 7,
-      "productCount": 35,
+      "productCount": 34,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 110669
-        },
         {
           "date": "2026-12-04",
           "usageQty": 105102
@@ -87,7 +79,11 @@
         },
         {
           "date": "2026-12-09",
-          "usageQty": 140208
+          "usageQty": 107438
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 140088
         }
       ]
     },
@@ -95,15 +91,11 @@
       "itemCode": "BS0011",
       "itemName": "알루미늄리드지 (원데이-스플레쉬)_유광 코팅",
       "specification": "BS0011-001",
-      "totalUsageQty": 7130,
-      "averageDailyUsage": 1018.5714285714286,
+      "totalUsageQty": 19000,
+      "averageDailyUsage": 2714.285714285714,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -127,6 +119,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 11870
         }
       ]
     },
@@ -134,15 +130,11 @@
       "itemCode": "BS0031",
       "itemName": "알루미늄리드지 (원데이-MPG&E)_유광 코팅",
       "specification": "BS0031-004",
-      "totalUsageQty": 200455,
-      "averageDailyUsage": 28636.428571428572,
+      "totalUsageQty": 202420,
+      "averageDailyUsage": 28917.14285714286,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 6530
@@ -166,6 +158,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 19110
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 1965
         }
       ]
     },
@@ -173,15 +169,11 @@
       "itemCode": "BS0036",
       "itemName": "알루미늄리드지 (PIA 1Day)_유광 코팅",
       "specification": "BS0036-001",
-      "totalUsageQty": 577045,
-      "averageDailyUsage": 82435,
+      "totalUsageQty": 514810,
+      "averageDailyUsage": 73544.28571428571,
       "dayCount": 7,
-      "productCount": 17,
+      "productCount": 16,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 107930
-        },
         {
           "date": "2026-12-04",
           "usageQty": 81410
@@ -204,7 +196,11 @@
         },
         {
           "date": "2026-12-09",
-          "usageQty": 70705
+          "usageQty": 69395
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 47005
         }
       ]
     },
@@ -217,10 +213,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 17553
@@ -244,6 +236,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -256,10 +252,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -283,6 +275,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -290,15 +286,11 @@
       "itemCode": "BS0050",
       "itemName": "알루미늄리드지 (Iris_수지그레이)_무광 코팅",
       "specification": "BS0050-002",
-      "totalUsageQty": 211675,
-      "averageDailyUsage": 30239.285714285714,
+      "totalUsageQty": 174960,
+      "averageDailyUsage": 24994.285714285714,
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 53370
-        },
         {
           "date": "2026-12-04",
           "usageQty": 38775
@@ -322,6 +314,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 1525
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 16655
         }
       ]
     },
@@ -334,10 +330,6 @@
       "dayCount": 7,
       "productCount": 3,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -361,6 +353,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 23890
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -368,15 +364,11 @@
       "itemCode": "BS0053",
       "itemName": "알루미늄리드지 (국내/중국 1-Day Soft)_무광 코팅",
       "specification": "BS0053-002",
-      "totalUsageQty": 141300,
-      "averageDailyUsage": 20185.714285714286,
+      "totalUsageQty": 132375,
+      "averageDailyUsage": 18910.714285714286,
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 23885
-        },
         {
           "date": "2026-12-04",
           "usageQty": 51330
@@ -400,6 +392,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 23895
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 14960
         }
       ]
     },
@@ -407,15 +403,11 @@
       "itemCode": "BS0054",
       "itemName": "알루미늄리드지 (국내/중국 원데이_아이리스)_무광 코팅",
       "specification": "BS0054-003",
-      "totalUsageQty": 1134055,
-      "averageDailyUsage": 162007.85714285713,
+      "totalUsageQty": 1134282,
+      "averageDailyUsage": 162040.2857142857,
       "dayCount": 7,
       "productCount": 16,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 246298
-        },
         {
           "date": "2026-12-04",
           "usageQty": 245174
@@ -438,7 +430,11 @@
         },
         {
           "date": "2026-12-09",
-          "usageQty": 201340
+          "usageQty": 199310
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 248555
         }
       ]
     },
@@ -451,10 +447,6 @@
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -478,6 +470,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -485,15 +481,11 @@
       "itemCode": "BS0059",
       "itemName": "알루미늄리드지 (Bella_1Day_컬러 리드지)_유광 코팅",
       "specification": "BS0059-001",
-      "totalUsageQty": 80487,
-      "averageDailyUsage": 11498.142857142857,
+      "totalUsageQty": 77929,
+      "averageDailyUsage": 11132.714285714286,
       "dayCount": 7,
       "productCount": 5,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 30502
-        },
         {
           "date": "2026-12-04",
           "usageQty": 12780
@@ -517,6 +509,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 9295
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 27944
         }
       ]
     },
@@ -524,15 +520,11 @@
       "itemCode": "BS0073",
       "itemName": "알루미늄리드지 (일본 PIA 1day 55%)_유광 코팅",
       "specification": "BS0073-002",
-      "totalUsageQty": 2728635,
-      "averageDailyUsage": 389805,
+      "totalUsageQty": 2668495,
+      "averageDailyUsage": 381213.5714285714,
       "dayCount": 7,
-      "productCount": 72,
+      "productCount": 75,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 322965
-        },
         {
           "date": "2026-12-04",
           "usageQty": 336660
@@ -555,7 +547,89 @@
         },
         {
           "date": "2026-12-09",
-          "usageQty": 370755
+          "usageQty": 363395
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 270185
+        }
+      ]
+    },
+    {
+      "itemCode": "BS0082",
+      "itemName": "알루미늄리드지 (PIA 55% 1Day Clear UV)_유광 코팅",
+      "specification": "BS0082-001",
+      "totalUsageQty": 9360,
+      "averageDailyUsage": 1337.142857142857,
+      "dayCount": 7,
+      "productCount": 1,
+      "dailyUsage": [
+        {
+          "date": "2026-12-04",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-05",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-06",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-07",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-08",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-09",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 9360
+        }
+      ]
+    },
+    {
+      "itemCode": "BS0083",
+      "itemName": "알루미늄리드지 (체코 Alensa US 원데이 리드지)_유광 코팅",
+      "specification": "BS0083-002",
+      "totalUsageQty": 41465,
+      "averageDailyUsage": 5923.571428571428,
+      "dayCount": 7,
+      "productCount": 1,
+      "dailyUsage": [
+        {
+          "date": "2026-12-04",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-05",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-06",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-07",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-08",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-09",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 41465
         }
       ]
     },
@@ -563,15 +637,11 @@
       "itemCode": "BS0086",
       "itemName": "알루미늄리드지 (Iris_수지브라운)_무광 코팅",
       "specification": "BS0086-001",
-      "totalUsageQty": 59610,
-      "averageDailyUsage": 8515.714285714286,
+      "totalUsageQty": 94670,
+      "averageDailyUsage": 13524.285714285714,
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 11355
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -595,6 +665,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 3300
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 46415
         }
       ]
     },
@@ -602,15 +676,11 @@
       "itemCode": "BS0095",
       "itemName": "알루미늄리드지 (러시아 Optic Center 1-Day GO 리드지)",
       "specification": "BS0095-003",
-      "totalUsageQty": 21385,
-      "averageDailyUsage": 3055,
+      "totalUsageQty": 11320,
+      "averageDailyUsage": 1617.142857142857,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 10065
-        },
         {
           "date": "2026-12-04",
           "usageQty": 11320
@@ -634,44 +704,9 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
-        }
-      ]
-    },
-    {
-      "itemCode": "BS0100",
-      "itemName": "알루미늄리드지 (렌즈타운 Lighly Rose 1Day Beige)_유광 코팅",
-      "specification": "BS0100-001",
-      "totalUsageQty": 5240,
-      "averageDailyUsage": 748.5714285714286,
-      "dayCount": 7,
-      "productCount": 1,
-      "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 5240
         },
         {
-          "date": "2026-12-04",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-05",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-06",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-07",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-08",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "usageQty": 0
         }
       ]
@@ -685,10 +720,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 4545
@@ -712,44 +743,9 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
-        }
-      ]
-    },
-    {
-      "itemCode": "BS0102",
-      "itemName": "알루미늄리드지 (렌즈타운 Lighly Rose 1Day Rose)_유광 코팅",
-      "specification": "BS0102-001",
-      "totalUsageQty": 6175,
-      "averageDailyUsage": 882.1428571428571,
-      "dayCount": 7,
-      "productCount": 1,
-      "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 6175
         },
         {
-          "date": "2026-12-04",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-05",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-06",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-07",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-08",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "usageQty": 0
         }
       ]
@@ -758,15 +754,11 @@
       "itemCode": "BS0115",
       "itemName": "알루미늄리드지 (무지-백색_PET12/AL30/CPP100_White 리버스인쇄)",
       "specification": "BS0115-001",
-      "totalUsageQty": 866827,
-      "averageDailyUsage": 123832.42857142857,
+      "totalUsageQty": 906089,
+      "averageDailyUsage": 129441.28571428571,
       "dayCount": 7,
       "productCount": 6,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 68859
-        },
         {
           "date": "2026-12-04",
           "usageQty": 56647
@@ -789,7 +781,11 @@
         },
         {
           "date": "2026-12-09",
-          "usageQty": 173846
+          "usageQty": 163564
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 118403
         }
       ]
     },
@@ -797,15 +793,11 @@
       "itemCode": "BS0119",
       "itemName": "알루미늄리드지 (렌즈타운 Lighly Rose 1Day Berry)_유광 코팅",
       "specification": "BS0119-001",
-      "totalUsageQty": 10255,
-      "averageDailyUsage": 1465,
+      "totalUsageQty": 2410,
+      "averageDailyUsage": 344.2857142857143,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 7845
-        },
         {
           "date": "2026-12-04",
           "usageQty": 2410
@@ -829,6 +821,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -841,10 +837,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -868,6 +860,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -880,10 +876,6 @@
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -907,6 +899,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -914,15 +910,11 @@
       "itemCode": "BS0132",
       "itemName": "알루미늄리드지 (Iris Toric 헤일로 브라운)_유광 코팅",
       "specification": "BS0132-002",
-      "totalUsageQty": 7080,
-      "averageDailyUsage": 1011.4285714285714,
+      "totalUsageQty": 30925,
+      "averageDailyUsage": 4417.857142857143,
       "dayCount": 7,
-      "productCount": 2,
+      "productCount": 3,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -946,6 +938,49 @@
         {
           "date": "2026-12-09",
           "usageQty": 4800
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 23845
+        }
+      ]
+    },
+    {
+      "itemCode": "BS0133",
+      "itemName": "알루미늄리드지 (Iris Toric 헤일로 그레이)_유광 코팅",
+      "specification": "BS0133-002",
+      "totalUsageQty": 22730,
+      "averageDailyUsage": 3247.1428571428573,
+      "dayCount": 7,
+      "productCount": 3,
+      "dailyUsage": [
+        {
+          "date": "2026-12-04",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-05",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-06",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-07",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-08",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-09",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 22730
         }
       ]
     },
@@ -953,15 +988,11 @@
       "itemCode": "BS0145",
       "itemName": "알루미늄리드지 (일본 PIA 1day 38% mimuco)_유광 코팅",
       "specification": "BS0145-001",
-      "totalUsageQty": 32450,
-      "averageDailyUsage": 4635.714285714285,
+      "totalUsageQty": 36380,
+      "averageDailyUsage": 5197.142857142857,
       "dayCount": 7,
       "productCount": 5,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -985,6 +1016,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 8440
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 3930
         }
       ]
     },
@@ -997,10 +1032,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1024,6 +1055,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1031,15 +1066,11 @@
       "itemCode": "BS0159",
       "itemName": "알루미늄리드지 (Bioxifilcon A Daily 공용 리드지)_무광 코팅",
       "specification": "BS0159-002",
-      "totalUsageQty": 43830,
-      "averageDailyUsage": 6261.428571428572,
+      "totalUsageQty": 25215,
+      "averageDailyUsage": 3602.1428571428573,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 20535
-        },
         {
           "date": "2026-12-04",
           "usageQty": 2155
@@ -1063,45 +1094,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 1660
-        }
-      ]
-    },
-    {
-      "itemCode": "BS0170",
-      "itemName": "알루미늄리드지 (러시아 Bi-focal_8.40_1-day 리드지)_무광 코팅",
-      "specification": "BS0170-001",
-      "totalUsageQty": 20885,
-      "averageDailyUsage": 2983.5714285714284,
-      "dayCount": 7,
-      "productCount": 1,
-      "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 20885
         },
         {
-          "date": "2026-12-04",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-05",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-06",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-07",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-08",
-          "usageQty": 0
-        },
-        {
-          "date": "2026-12-09",
-          "usageQty": 0
+          "date": "2026-12-10",
+          "usageQty": 1920
         }
       ]
     },
@@ -1114,10 +1110,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 15645
@@ -1141,6 +1133,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1153,10 +1149,6 @@
       "dayCount": 7,
       "productCount": 3,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1180,6 +1172,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 2909
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1192,10 +1188,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1219,6 +1211,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 1840
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1226,15 +1222,11 @@
       "itemCode": "BS0198",
       "itemName": "알루미늄리드지 (PIA_1D 38% Lumie U)_유광 코팅",
       "specification": "BS0198-001",
-      "totalUsageQty": 13905,
-      "averageDailyUsage": 1986.4285714285713,
+      "totalUsageQty": 4395,
+      "averageDailyUsage": 627.8571428571429,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 9510
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1258,6 +1250,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1265,15 +1261,11 @@
       "itemCode": "BS0204",
       "itemName": "알루미늄리드지 (OSC DYE 원데이 리드지)_유광코팅",
       "specification": "BS0204-002",
-      "totalUsageQty": 32728,
-      "averageDailyUsage": 4675.428571428572,
+      "totalUsageQty": 24761,
+      "averageDailyUsage": 3537.285714285714,
       "dayCount": 7,
       "productCount": 3,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 7967
-        },
         {
           "date": "2026-12-04",
           "usageQty": 24761
@@ -1297,6 +1289,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1304,15 +1300,11 @@
       "itemCode": "BS0205",
       "itemName": "알루미늄리드지 (PIA_1D 55% mimuco Toric리드지)_유광코팅",
       "specification": "BS0205-001",
-      "totalUsageQty": 34940,
-      "averageDailyUsage": 4991.428571428572,
+      "totalUsageQty": 11700,
+      "averageDailyUsage": 1671.4285714285713,
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 23240
-        },
         {
           "date": "2026-12-04",
           "usageQty": 11700
@@ -1336,6 +1328,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1343,15 +1339,11 @@
       "itemCode": "BS0212",
       "itemName": "알루미늄리드지 (폴란드 FML eyeVista Metha1Day 리드지)_유광 코팅",
       "specification": "BS0212-001",
-      "totalUsageQty": 4305,
-      "averageDailyUsage": 615,
+      "totalUsageQty": 8325,
+      "averageDailyUsage": 1189.2857142857142,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1375,6 +1367,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 4020
         }
       ]
     },
@@ -1382,15 +1378,11 @@
       "itemCode": "BS0214",
       "itemName": "알루미늄리드지 (Bella 리뉴얼 원데이 리드지(아랍))_유광코팅",
       "specification": "BS0214-001",
-      "totalUsageQty": 125380,
-      "averageDailyUsage": 17911.428571428572,
+      "totalUsageQty": 155873,
+      "averageDailyUsage": 22267.571428571428,
       "dayCount": 7,
-      "productCount": 8,
+      "productCount": 7,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 18007
-        },
         {
           "date": "2026-12-04",
           "usageQty": 41032
@@ -1414,6 +1406,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 14606
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 48500
         }
       ]
     },
@@ -1426,10 +1422,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1453,6 +1445,49 @@
         {
           "date": "2026-12-09",
           "usageQty": 1212
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
+        }
+      ]
+    },
+    {
+      "itemCode": "BS0220",
+      "itemName": "알루미늄리드지 (러시아 Optic Center ADRIA MIX 리드지)_무광코팅",
+      "specification": "BS0220-001",
+      "totalUsageQty": 55,
+      "averageDailyUsage": 7.857142857142857,
+      "dayCount": 7,
+      "productCount": 1,
+      "dailyUsage": [
+        {
+          "date": "2026-12-04",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-05",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-06",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-07",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-08",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-09",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 55
         }
       ]
     },
@@ -1465,10 +1500,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1492,6 +1523,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1504,10 +1539,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1531,6 +1562,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1543,10 +1578,6 @@
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1570,6 +1601,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1582,10 +1617,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 1933
@@ -1609,6 +1640,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1616,15 +1651,11 @@
       "itemCode": "BS0248",
       "itemName": "알루미늄리드지 (일본 T-garden_1D 55% Cheritta)_유광코팅",
       "specification": "BS0248-001",
-      "totalUsageQty": 47560,
-      "averageDailyUsage": 6794.285714285715,
+      "totalUsageQty": 56570,
+      "averageDailyUsage": 8081.428571428572,
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1648,6 +1679,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 14385
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 9010
         }
       ]
     },
@@ -1660,10 +1695,6 @@
       "dayCount": 7,
       "productCount": 3,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1687,6 +1718,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 32515
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1694,15 +1729,11 @@
       "itemCode": "BS0264",
       "itemName": "알루미늄리드지 (영국 FGC Metha1Day Color 리드지)",
       "specification": "BS0264-001",
-      "totalUsageQty": 20355,
-      "averageDailyUsage": 2907.8571428571427,
+      "totalUsageQty": 27490,
+      "averageDailyUsage": 3927.1428571428573,
       "dayCount": 7,
-      "productCount": 3,
+      "productCount": 4,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 11960
@@ -1726,6 +1757,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 7135
         }
       ]
     },
@@ -1733,15 +1768,11 @@
       "itemCode": "BS0273",
       "itemName": "알루미늄리드지 (Bella 리뉴얼 원데이 리드지(사우디))",
       "specification": "BS0273-001",
-      "totalUsageQty": 38265,
-      "averageDailyUsage": 5466.428571428572,
+      "totalUsageQty": 56607,
+      "averageDailyUsage": 8086.714285714285,
       "dayCount": 7,
       "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1760,11 +1791,15 @@
         },
         {
           "date": "2026-12-08",
-          "usageQty": 20677
+          "usageQty": 18848
         },
         {
           "date": "2026-12-09",
           "usageQty": 17588
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 20171
         }
       ]
     },
@@ -1772,15 +1807,11 @@
       "itemCode": "BS0279",
       "itemName": "알루미늄리드지 (일본 HAPA(PIA) 1D 55% Sugar High Kristin)",
       "specification": "BS0279-001",
-      "totalUsageQty": 42380,
-      "averageDailyUsage": 6054.285714285715,
+      "totalUsageQty": 28790,
+      "averageDailyUsage": 4112.857142857143,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 13590
-        },
         {
           "date": "2026-12-04",
           "usageQty": 13240
@@ -1804,6 +1835,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1811,15 +1846,11 @@
       "itemCode": "BS0280",
       "itemName": "알루미늄리드지 (일본 HAPA(PIA) 1D 55% Sugar High Kristin Plus)",
       "specification": "BS0280-001",
-      "totalUsageQty": 7435,
-      "averageDailyUsage": 1062.142857142857,
+      "totalUsageQty": 4880,
+      "averageDailyUsage": 697.1428571428571,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 2555
-        },
         {
           "date": "2026-12-04",
           "usageQty": 1240
@@ -1843,6 +1874,49 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
+        }
+      ]
+    },
+    {
+      "itemCode": "BS0286",
+      "itemName": "알루미늄리드지 (하파크리스틴_1Day Color)_14.5 유광 코팅",
+      "specification": "BS0286-001",
+      "totalUsageQty": 51286,
+      "averageDailyUsage": 7326.571428571428,
+      "dayCount": 7,
+      "productCount": 2,
+      "dailyUsage": [
+        {
+          "date": "2026-12-04",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-05",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-06",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-07",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-08",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-09",
+          "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 51286
         }
       ]
     },
@@ -1850,15 +1924,11 @@
       "itemCode": "BS0316",
       "itemName": "알루미늄리드지 (PIA_1M 38% LILMOON 리드지)",
       "specification": "BS0316-001",
-      "totalUsageQty": 6630,
-      "averageDailyUsage": 947.1428571428571,
+      "totalUsageQty": 7115,
+      "averageDailyUsage": 1016.4285714285714,
       "dayCount": 7,
-      "productCount": 4,
+      "productCount": 5,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1882,6 +1952,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 5205
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 485
         }
       ]
     },
@@ -1894,10 +1968,6 @@
       "dayCount": 7,
       "productCount": 17,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 19740
@@ -1921,6 +1991,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 8090
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -1928,15 +2002,11 @@
       "itemCode": "BS0318",
       "itemName": "알루미늄리드지 (PIA_1M 38% feliamo 리드지)",
       "specification": "BS0318-001",
-      "totalUsageQty": 47928,
-      "averageDailyUsage": 6846.857142857143,
+      "totalUsageQty": 50053,
+      "averageDailyUsage": 7150.428571428572,
       "dayCount": 7,
       "productCount": 11,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1960,6 +2030,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 6410
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 2125
         }
       ]
     },
@@ -1967,15 +2041,11 @@
       "itemCode": "BS0337",
       "itemName": "알루미늄리드지 (PIA_1M 38% TOPARDS 리드지)",
       "specification": "BS0337-001",
-      "totalUsageQty": 51859,
-      "averageDailyUsage": 7408.428571428572,
+      "totalUsageQty": 58309,
+      "averageDailyUsage": 8329.857142857143,
       "dayCount": 7,
       "productCount": 6,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -1999,6 +2069,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 7450
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 6450
         }
       ]
     },
@@ -2011,10 +2085,6 @@
       "dayCount": 7,
       "productCount": 3,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2038,6 +2108,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 12335
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2045,15 +2119,11 @@
       "itemCode": "BS0343",
       "itemName": "알루미늄리드지 (렌즈미 CleanFit O2 clear 1Day (30개입))",
       "specification": "BS0343-001",
-      "totalUsageQty": 43162,
-      "averageDailyUsage": 6166,
+      "totalUsageQty": 29083,
+      "averageDailyUsage": 4154.714285714285,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 14079
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2077,6 +2147,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2084,15 +2158,11 @@
       "itemCode": "BS0353",
       "itemName": "알루미늄리드지 (PIA_1D 55% Chapun 리드지)",
       "specification": "BS0353-001",
-      "totalUsageQty": 93385,
-      "averageDailyUsage": 13340.714285714286,
+      "totalUsageQty": 92300,
+      "averageDailyUsage": 13185.714285714286,
       "dayCount": 7,
       "productCount": 5,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 4645
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2116,6 +2186,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 23675
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 3560
         }
       ]
     },
@@ -2123,15 +2197,11 @@
       "itemCode": "BS0354",
       "itemName": "알루미늄리드지 (PIA_1D 55% CoFANCY 리드지)",
       "specification": "BS0354-001",
-      "totalUsageQty": 201115,
-      "averageDailyUsage": 28730.714285714286,
+      "totalUsageQty": 172115,
+      "averageDailyUsage": 24587.85714285714,
       "dayCount": 7,
-      "productCount": 8,
+      "productCount": 7,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 29000
-        },
         {
           "date": "2026-12-04",
           "usageQty": 22690
@@ -2155,6 +2225,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 6030
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2162,15 +2236,11 @@
       "itemCode": "BS0355",
       "itemName": "알루미늄리드지 (PIA_1D 55% ML 리드지)",
       "specification": "BS0355-001",
-      "totalUsageQty": 36935,
-      "averageDailyUsage": 5276.428571428572,
+      "totalUsageQty": 25760,
+      "averageDailyUsage": 3680,
       "dayCount": 7,
       "productCount": 4,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 11175
-        },
         {
           "date": "2026-12-04",
           "usageQty": 2675
@@ -2194,6 +2264,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2201,15 +2275,11 @@
       "itemCode": "BS0356",
       "itemName": "알루미늄리드지 (PIA_1D 55% 리본 렌즈 리드지)",
       "specification": "BS0356-001",
-      "totalUsageQty": 25430,
-      "averageDailyUsage": 3632.8571428571427,
+      "totalUsageQty": 20080,
+      "averageDailyUsage": 2868.5714285714284,
       "dayCount": 7,
-      "productCount": 3,
+      "productCount": 2,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 5350
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2233,6 +2303,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 18135
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2240,15 +2314,11 @@
       "itemCode": "BS0358",
       "itemName": "알루미늄리드지 (Clalen Iris Color M)",
       "specification": "BS0358-001",
-      "totalUsageQty": 10935,
-      "averageDailyUsage": 1562.142857142857,
+      "totalUsageQty": 6814,
+      "averageDailyUsage": 973.4285714285714,
       "dayCount": 7,
       "productCount": 3,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 4121
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2272,6 +2342,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2284,10 +2358,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2311,6 +2381,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2323,10 +2397,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2350,6 +2420,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2362,10 +2436,6 @@
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2389,6 +2459,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2396,15 +2470,11 @@
       "itemCode": "BS0364",
       "itemName": "알루미늄리드지 (일본 Sincere Amazon 1day 55% 리드지)",
       "specification": "BS0364-001",
-      "totalUsageQty": 193391,
-      "averageDailyUsage": 27627.285714285714,
+      "totalUsageQty": 124893,
+      "averageDailyUsage": 17841.85714285714,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 68498
-        },
         {
           "date": "2026-12-04",
           "usageQty": 57982
@@ -2428,6 +2498,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2435,15 +2509,11 @@
       "itemCode": "BS0366",
       "itemName": "알루미늄리드지 (Clalen O2O2 Color 1Day EverView)",
       "specification": "BS0366-001",
-      "totalUsageQty": 112858,
-      "averageDailyUsage": 16122.57142857143,
+      "totalUsageQty": 92527,
+      "averageDailyUsage": 13218.142857142857,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 20331
-        },
         {
           "date": "2026-12-04",
           "usageQty": 44956
@@ -2467,6 +2537,10 @@
         {
           "date": "2026-12-09",
           "usageQty": 0
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 0
         }
       ]
     },
@@ -2474,15 +2548,11 @@
       "itemCode": "BS0369",
       "itemName": "알루미늄리드지 (브라질 1dayBLISTER SIHY 45 A MONTHLY)",
       "specification": "BS0369-001",
-      "totalUsageQty": 19781,
-      "averageDailyUsage": 2825.8571428571427,
+      "totalUsageQty": 65666,
+      "averageDailyUsage": 9380.857142857143,
       "dayCount": 7,
       "productCount": 1,
       "dailyUsage": [
-        {
-          "date": "2026-12-03",
-          "usageQty": 0
-        },
         {
           "date": "2026-12-04",
           "usageQty": 0
@@ -2505,7 +2575,11 @@
         },
         {
           "date": "2026-12-09",
-          "usageQty": 19781
+          "usageQty": 17713
+        },
+        {
+          "date": "2026-12-10",
+          "usageQty": 47953
         }
       ]
     }
