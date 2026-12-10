@@ -1,12 +1,11 @@
 {
   "lastCollection": {
-    "at": "2026-12-10T14:44:15+09:00",
-    "scope": "all",
-    "mode": "regular",
-    "reason": "aps_changed",
+    "at": "2026-12-10T16:35:12+09:00",
+    "scope": "inventory",
+    "mode": "manual",
+    "reason": "manual_inventory",
     "status": "success",
     "files": [
-      "aps-lidding-requirement.json",
       "bom-product-lidding.json",
       "dashboard-snapshot.json",
       "lidding-inventory.json",
@@ -28,7 +27,7 @@
     ]
   },
   "lastManualCollection": {
-    "at": "2026-12-10T10:22:24+09:00",
+    "at": "2026-12-10T16:35:12+09:00",
     "scope": "inventory",
     "mode": "manual",
     "reason": "manual_inventory",
@@ -41,20 +40,6 @@
     ]
   },
   "history": [
-    {
-      "at": "2026-12-08T15:23:04+09:00",
-      "scope": "all",
-      "mode": "regular",
-      "reason": "aps_changed",
-      "status": "success",
-      "files": [
-        "aps-lidding-requirement.json",
-        "bom-product-lidding.json",
-        "dashboard-snapshot.json",
-        "lidding-inventory.json",
-        "lidding-purchase-inbound.json"
-      ]
-    },
     {
       "at": "2026-12-09T07:12:02+09:00",
       "scope": "all",
@@ -153,6 +138,19 @@
       "status": "success",
       "files": [
         "aps-lidding-requirement.json",
+        "bom-product-lidding.json",
+        "dashboard-snapshot.json",
+        "lidding-inventory.json",
+        "lidding-purchase-inbound.json"
+      ]
+    },
+    {
+      "at": "2026-12-10T16:35:12+09:00",
+      "scope": "inventory",
+      "mode": "manual",
+      "reason": "manual_inventory",
+      "status": "success",
+      "files": [
         "bom-product-lidding.json",
         "dashboard-snapshot.json",
         "lidding-inventory.json",
