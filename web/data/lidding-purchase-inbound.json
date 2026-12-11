@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-11T14:45:16+09:00",
-  "queryDate": "2026-12-11 14:45",
-  "dateFrom": "2026-10-11",
-  "dateTo": "2026-12-11",
+  "collectedAt": "2026-12-12T06:50:17+09:00",
+  "queryDate": "2026-12-12 06:50",
+  "dateFrom": "2026-10-12",
+  "dateTo": "2026-12-12",
   "historyWindow": "recent two months",
   "excludedRows": [
     {
@@ -22,20 +22,20 @@
       "reason": "유효 미납 발주 아님"
     }
   ],
-  "pendingApprovalTotal": 500000,
+  "pendingApprovalTotal": 0,
   "apiFilters": {
     "requests": "itm_cd=BS, not_ordered=1",
     "orders": "itm_cd=BS, open_only=1"
   },
-  "requestSourceRowCount": 4,
-  "purchaseOrderSourceRowCount": 39,
-  "matchedLiddingRequestRows": 2,
-  "matchedLiddingPurchaseOrderRows": 26,
+  "requestSourceRowCount": 3,
+  "purchaseOrderSourceRowCount": 40,
+  "matchedLiddingRequestRows": 1,
+  "matchedLiddingPurchaseOrderRows": 27,
   "openLiddingItemCount": 20,
   "inboundWaitItemCount": 19,
-  "purchaseWaitItemCount": 2,
-  "inboundWaitTotal": 15466397,
-  "purchaseWaitTotal": 600000,
+  "purchaseWaitItemCount": 1,
+  "inboundWaitTotal": 15966397,
+  "purchaseWaitTotal": 100000,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
   "includedMissingRequestNoRows": 3,
@@ -203,41 +203,24 @@
       ]
     },
     {
-      "requestQty": 500000,
+      "requestQty": 0,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 500000,
-      "purchaseOrderQty": 200000,
+      "purchaseWaitQty": 0,
+      "purchaseOrderQty": 700000,
       "provisionalReceiptQty": 56000,
       "receivedQty": 56000,
-      "inboundWaitQty": 144000,
-      "pendingApprovalQty": 500000,
-      "pendingRequests": [
-        {
-          "requestNo": "PR-2612100007",
-          "requestSeq": 1,
-          "quantity": 500000,
-          "status": "기안"
-        }
-      ],
+      "inboundWaitQty": 644000,
+      "pendingApprovalQty": 0,
+      "pendingRequests": [],
       "itemCode": "BS0059",
       "itemName": "알루미늄리드지 (Bella_1Day_컬러 리드지)_유광 코팅",
       "specification": "BS0059-001",
-      "openRequestCount": 1,
-      "openPurchaseOrderCount": 1,
-      "nextRequestedDeliveryDate": "2026-12-16",
+      "openRequestCount": 0,
+      "openPurchaseOrderCount": 2,
+      "nextRequestedDeliveryDate": null,
       "nextOrderDeliveryDate": "2026-10-28",
       "nextDeliveryDate": "2026-10-28",
-      "requests": [
-        {
-          "requestNo": "PR-2612100007",
-          "requestSeq": 1,
-          "requestDate": "2026-12-10",
-          "requestedDeliveryDate": "2026-12-16",
-          "requestQty": 500000,
-          "purchaseOrderQty": 0,
-          "purchaseWaitQty": 500000
-        }
-      ],
+      "requests": [],
       "purchaseOrders": [
         {
           "purchaseOrderNo": "PO-2610140007",
@@ -251,6 +234,20 @@
           "receivedQty": 56000,
           "inboundWaitQty": 144000,
           "orderStatus": "납품진행",
+          "supplierName": "피앤피 주식회사"
+        },
+        {
+          "purchaseOrderNo": "PO-2612110008",
+          "purchaseOrderSeq": 1,
+          "purchaseOrderDate": "2026-12-11",
+          "requestNo": "PR-2612100007",
+          "requestSeq": 1,
+          "deliveryDate": "2026-12-16",
+          "purchaseOrderQty": 500000,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 500000,
+          "orderStatus": "발주",
           "supplierName": "피앤피 주식회사"
         }
       ]
