@@ -1,7 +1,7 @@
 {
-  "snapshotAt": "2026-12-14T14:44:04+09:00",
-  "scope": "all",
-  "reason": "aps_changed",
+  "snapshotAt": "2026-12-14T16:41:06+09:00",
+  "scope": "inventory",
+  "reason": "manual_inventory",
   "channels": {
     "aps": {
       "generatedAt": "2026-12-14T14:44:04+09:00",
@@ -131307,7 +131307,7 @@
       ]
     },
     "inventory": {
-      "generatedAt": "2026-12-14T14:43:58+09:00",
+      "generatedAt": "2026-12-14T16:41:06+09:00",
       "snapshotDate": "2026-12-14",
       "warehouseOptions": [
         {
@@ -131330,7 +131330,7 @@
       "itemCount": 249,
       "sourceRowCount": 491,
       "rawLiddingSourceRowCount": 494,
-      "stockTotal": 80526991,
+      "stockTotal": 80418293,
       "inspectionWaitTotal": 3272000,
       "inspectionAggregation": "max-per-item",
       "formula": {
@@ -131341,7 +131341,7 @@
       "qualityChecks": {
         "sourceCountsValidated": true,
         "stockTotalReconciled": true,
-        "negativeStockSourceRowCount": 1,
+        "negativeStockSourceRowCount": 2,
         "duplicateWarehouseItemSourceRowCount": 3,
         "inspectionRepeatedWarehouseRowCount": 6,
         "inspectionConflictItemCount": 0
@@ -131391,7 +131391,7 @@
           "itemCode": "BS0005",
           "itemName": "알루미늄리드지 (Monthly_무지)",
           "specification": "BS0005-002",
-          "stockQty": 11398810,
+          "stockQty": 11396122,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -131404,7 +131404,7 @@
             {
               "warehouseCode": "P010",
               "warehouseName": "A관 공정부자재",
-              "stockQty": 358534,
+              "stockQty": 355846,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -131885,7 +131885,7 @@
           "itemCode": "BS0036",
           "itemName": "알루미늄리드지 (PIA 1Day)_유광 코팅",
           "specification": "BS0036-001",
-          "stockQty": 567759,
+          "stockQty": 565024,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -131905,7 +131905,7 @@
             {
               "warehouseCode": "P030",
               "warehouseName": "C관 공정부자재",
-              "stockQty": 377759,
+              "stockQty": 375024,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -132493,7 +132493,7 @@
           "itemCode": "BS0054",
           "itemName": "알루미늄리드지 (국내/중국 원데이_아이리스)_무광 코팅",
           "specification": "BS0054-003",
-          "stockQty": 2268836,
+          "stockQty": 2232721,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -132513,7 +132513,7 @@
             {
               "warehouseCode": "P030",
               "warehouseName": "C관 공정부자재",
-              "stockQty": 1069370,
+              "stockQty": 1033255,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -133101,13 +133101,13 @@
           "itemCode": "BS0073",
           "itemName": "알루미늄리드지 (일본 PIA 1day 55%)_유광 코팅",
           "specification": "BS0073-002",
-          "stockQty": 289949,
+          "stockQty": 258584,
           "inspectionWaitQty": 2350000,
           "warehouses": [
             {
               "warehouseCode": "300",
               "warehouseName": "L관창고(자재)",
-              "stockQty": 0,
+              "stockQty": -800000,
               "inspectionWaitQty": 2350000,
               "hasSourceRow": true
             },
@@ -133121,7 +133121,7 @@
             {
               "warehouseCode": "P030",
               "warehouseName": "C관 공정부자재",
-              "stockQty": 254240,
+              "stockQty": 1022875,
               "inspectionWaitQty": 2350000,
               "hasSourceRow": true
             },
@@ -133709,7 +133709,7 @@
           "itemCode": "BS0091",
           "itemName": "알루미늄리드지 (렌즈미 Realsome_Choco)_유광 코팅",
           "specification": "BS0091-001",
-          "stockQty": 99885,
+          "stockQty": 98350,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -133729,7 +133729,7 @@
             {
               "warehouseCode": "P030",
               "warehouseName": "C관 공정부자재",
-              "stockQty": 99885,
+              "stockQty": 98350,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -134469,7 +134469,7 @@
           "itemCode": "BS0115",
           "itemName": "알루미늄리드지 (무지-백색_PET12/AL30/CPP100_White 리버스인쇄)",
           "specification": "BS0115-001",
-          "stockQty": 4954779,
+          "stockQty": 4947517,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -134496,7 +134496,7 @@
             {
               "warehouseCode": "S100",
               "warehouseName": "S관 공정부자재",
-              "stockQty": 181444,
+              "stockQty": 174182,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             }
@@ -135577,7 +135577,7 @@
             {
               "warehouseCode": "300",
               "warehouseName": "L관창고(자재)",
-              "stockQty": 291000,
+              "stockQty": 193000,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -135591,7 +135591,7 @@
             {
               "warehouseCode": "P030",
               "warehouseName": "C관 공정부자재",
-              "stockQty": 73780,
+              "stockQty": 171780,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -137813,7 +137813,7 @@
           "itemCode": "BS0243",
           "itemName": "알루미늄리드지 (영국 FGC SiHy 1Day 리드지)",
           "specification": "BS0243-001",
-          "stockQty": 697824,
+          "stockQty": 692864,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -137840,7 +137840,7 @@
             {
               "warehouseCode": "S100",
               "warehouseName": "S관 공정부자재",
-              "stockQty": 85824,
+              "stockQty": 80864,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             }
@@ -138991,7 +138991,7 @@
           "itemCode": "BS0286",
           "itemName": "알루미늄리드지 (하파크리스틴_1Day Color)_14.5 유광 코팅",
           "specification": "BS0286-001",
-          "stockQty": 875076,
+          "stockQty": 865091,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -139011,14 +139011,14 @@
             {
               "warehouseCode": "P030",
               "warehouseName": "C관 공정부자재",
-              "stockQty": 268502,
+              "stockQty": 265527,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
             {
               "warehouseCode": "S100",
               "warehouseName": "S관 공정부자재",
-              "stockQty": 119574,
+              "stockQty": 112564,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             }
@@ -139751,7 +139751,7 @@
           "itemCode": "BS0333",
           "itemName": "알루미늄리드지 (Monthly_무지) (80mm)",
           "specification": "BS0333-001",
-          "stockQty": 671491,
+          "stockQty": 668091,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -139764,7 +139764,7 @@
             {
               "warehouseCode": "P010",
               "warehouseName": "A관 공정부자재",
-              "stockQty": 294491,
+              "stockQty": 291091,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -140701,7 +140701,7 @@
           "itemCode": "BS0369",
           "itemName": "알루미늄리드지 (브라질 1dayBLISTER SIHY 45 A MONTHLY)",
           "specification": "BS0369-001",
-          "stockQty": 235727,
+          "stockQty": 228248,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -140728,7 +140728,7 @@
             {
               "warehouseCode": "S100",
               "warehouseName": "S관 공정부자재",
-              "stockQty": 85727,
+              "stockQty": 78248,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             }
@@ -140815,7 +140815,7 @@
           "itemCode": "BS0381",
           "itemName": "알루미늄리드지 (한국_하파크리스틴(1M)핑크 리드지)_14.5_유광코팅",
           "specification": "BS0381-001",
-          "stockQty": 230718,
+          "stockQty": 229544,
           "inspectionWaitQty": 0,
           "warehouses": [
             {
@@ -140828,7 +140828,7 @@
             {
               "warehouseCode": "P010",
               "warehouseName": "A관 공정부자재",
-              "stockQty": 29288,
+              "stockQty": 28114,
               "inspectionWaitQty": 0,
               "hasSourceRow": true
             },
@@ -140852,8 +140852,8 @@
       ]
     },
     "purchase": {
-      "collectedAt": "2026-12-14T14:43:58+09:00",
-      "queryDate": "2026-12-14 14:44",
+      "collectedAt": "2026-12-14T16:41:06+09:00",
+      "queryDate": "2026-12-14 16:41",
       "dateFrom": "2026-10-14",
       "dateTo": "2026-12-14",
       "historyWindow": "recent two months",
@@ -140881,13 +140881,13 @@
         "orders": "itm_cd=BS, open_only=1"
       },
       "requestSourceRowCount": 5,
-      "purchaseOrderSourceRowCount": 39,
+      "purchaseOrderSourceRowCount": 41,
       "matchedLiddingRequestRows": 1,
-      "matchedLiddingPurchaseOrderRows": 26,
-      "openLiddingItemCount": 20,
-      "inboundWaitItemCount": 19,
+      "matchedLiddingPurchaseOrderRows": 28,
+      "openLiddingItemCount": 21,
+      "inboundWaitItemCount": 20,
       "purchaseWaitItemCount": 1,
-      "inboundWaitTotal": 14032397,
+      "inboundWaitTotal": 14032427,
       "purchaseWaitTotal": 100000,
       "excludedMissingRequestNoRows": 0,
       "excludedMissingRequestNoQty": 0,
@@ -140979,6 +140979,56 @@
               "receivedQty": 470000,
               "inboundWaitQty": 30000,
               "orderStatus": "납품진행",
+              "supplierName": "피앤피 주식회사"
+            }
+          ]
+        },
+        {
+          "requestQty": 0,
+          "requestPurchaseOrderQty": 0,
+          "purchaseWaitQty": 0,
+          "purchaseOrderQty": 30,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 30,
+          "pendingApprovalQty": 0,
+          "pendingRequests": [],
+          "itemCode": "BS0053",
+          "itemName": "알루미늄리드지 (국내/중국 1-Day Soft)_무광 코팅",
+          "specification": "BS0053-002",
+          "openRequestCount": 0,
+          "openPurchaseOrderCount": 2,
+          "nextRequestedDeliveryDate": null,
+          "nextOrderDeliveryDate": "2026-12-18",
+          "nextDeliveryDate": "2026-12-18",
+          "requests": [],
+          "purchaseOrders": [
+            {
+              "purchaseOrderNo": "PO-2612140012",
+              "purchaseOrderSeq": 1,
+              "purchaseOrderDate": "2026-12-14",
+              "requestNo": "PR-2612140011",
+              "requestSeq": 1,
+              "deliveryDate": "2026-12-18",
+              "purchaseOrderQty": 10,
+              "provisionalReceiptQty": 0,
+              "receivedQty": 0,
+              "inboundWaitQty": 10,
+              "orderStatus": "발주",
+              "supplierName": "피앤피 주식회사"
+            },
+            {
+              "purchaseOrderNo": "PO-2612140013",
+              "purchaseOrderSeq": 1,
+              "purchaseOrderDate": "2026-12-14",
+              "requestNo": "PR-2612140012",
+              "requestSeq": 1,
+              "deliveryDate": "2026-12-18",
+              "purchaseOrderQty": 20,
+              "provisionalReceiptQty": 0,
+              "receivedQty": 0,
+              "inboundWaitQty": 20,
+              "orderStatus": "발주",
               "supplierName": "피앤피 주식회사"
             }
           ]
@@ -141699,10 +141749,10 @@
       ]
     },
     "bom": {
-      "generatedAt": "2026-12-14T14:43:53+09:00",
+      "generatedAt": "2026-12-14T16:41:01+09:00",
       "sourceSignature": "490c755beec900519cb32cb4232c517a2731142ac23befd3610433e507f61cec",
       "productSourceCount": 1815,
-      "bomSourceCount": 30602,
+      "bomSourceCount": 30624,
       "activePProductCount": 1815,
       "productApiFilterApplied": true,
       "bomApiFilterApplied": false,
