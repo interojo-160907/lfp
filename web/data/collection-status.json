@@ -1,9 +1,9 @@
 {
   "lastCollection": {
-    "at": "2026-12-16T15:40:56+09:00",
-    "scope": "inventory",
-    "mode": "manual",
-    "reason": "manual_inventory",
+    "at": "2026-12-17T06:54:10+09:00",
+    "scope": "support",
+    "mode": "regular",
+    "reason": "regular_16h_aps_not_complete",
     "status": "success",
     "files": [
       "bom-product-lidding.json",
@@ -13,13 +13,12 @@
     ]
   },
   "lastRegularCollection": {
-    "at": "2026-12-16T14:53:03+09:00",
-    "scope": "all",
+    "at": "2026-12-17T06:54:10+09:00",
+    "scope": "support",
     "mode": "regular",
-    "reason": "aps_changed",
+    "reason": "regular_16h_aps_not_complete",
     "status": "success",
     "files": [
-      "aps-lidding-requirement.json",
       "bom-product-lidding.json",
       "dashboard-snapshot.json",
       "lidding-inventory.json",
@@ -40,32 +39,6 @@
     ]
   },
   "history": [
-    {
-      "at": "2026-12-14T16:41:06+09:00",
-      "scope": "inventory",
-      "mode": "manual",
-      "reason": "manual_inventory",
-      "status": "success",
-      "files": [
-        "bom-product-lidding.json",
-        "dashboard-snapshot.json",
-        "lidding-inventory.json",
-        "lidding-purchase-inbound.json"
-      ]
-    },
-    {
-      "at": "2026-12-15T06:45:03+09:00",
-      "scope": "support",
-      "mode": "regular",
-      "reason": "regular_16h",
-      "status": "success",
-      "files": [
-        "bom-product-lidding.json",
-        "dashboard-snapshot.json",
-        "lidding-inventory.json",
-        "lidding-purchase-inbound.json"
-      ]
-    },
     {
       "at": "2026-12-15T07:12:02+09:00",
       "scope": "all",
@@ -175,6 +148,19 @@
       "scope": "inventory",
       "mode": "manual",
       "reason": "manual_inventory",
+      "status": "success",
+      "files": [
+        "bom-product-lidding.json",
+        "dashboard-snapshot.json",
+        "lidding-inventory.json",
+        "lidding-purchase-inbound.json"
+      ]
+    },
+    {
+      "at": "2026-12-17T06:54:10+09:00",
+      "scope": "support",
+      "mode": "regular",
+      "reason": "regular_16h_aps_not_complete",
       "status": "success",
       "files": [
         "bom-product-lidding.json",
