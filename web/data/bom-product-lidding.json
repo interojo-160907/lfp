@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T07:18:00+09:00",
-  "sourceSignature": "6971e273256600774298be94632f69abc0212c8f96aaba3f18774a3538d0b522",
-  "productSourceCount": 1815,
-  "bomSourceCount": 30688,
-  "activePProductCount": 1815,
+  "generatedAt": "2026-12-17T14:43:55+09:00",
+  "sourceSignature": "6b43d109523cce77f36782d10612ef9dbeb53ca80a215d084a063028594377b0",
+  "productSourceCount": 1823,
+  "bomSourceCount": 30761,
+  "activePProductCount": 1823,
   "productApiFilterApplied": true,
   "bomApiFilterApplied": false,
   "bomApiFilterReason": "BOM API supports exact gd_cd only; P-prefix + level-1 BS lidding filters are applied locally",
   "storageScope": "active P-code + level-1 active BS lidding only",
-  "mappingCount": 1735,
-  "mappedProductCount": 1735,
-  "liddingCodeCount": 253,
-  "specificationVersionCount": 253,
-  "unmappedProductCount": 80,
+  "mappingCount": 1741,
+  "mappedProductCount": 1741,
+  "liddingCodeCount": 254,
+  "specificationVersionCount": 254,
+  "unmappedProductCount": 82,
   "rows": [
     {
       "productCode": "P0001",
@@ -2638,6 +2638,72 @@
       "liddingCode": "BS0357",
       "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Month)",
       "liddingSpecification": "BS0357-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P0474",
+      "productName": "Clalen O2O2 D_Melt Gray",
+      "liddingCode": "BS0385",
+      "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
+      "liddingSpecification": "BS0385-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P0475",
+      "productName": "Clalen O2O2 D_Melt Rose",
+      "liddingCode": "BS0385",
+      "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
+      "liddingSpecification": "BS0385-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P0476",
+      "productName": "Clalen O2O2 D_Melt Beige",
+      "liddingCode": "BS0385",
+      "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
+      "liddingSpecification": "BS0385-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P0477",
+      "productName": "Clalen O2O2 D_Cloud Gray",
+      "liddingCode": "BS0385",
+      "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
+      "liddingSpecification": "BS0385-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P0478",
+      "productName": "Clalen O2O2 D_Cloud Choco",
+      "liddingCode": "BS0385",
+      "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
+      "liddingSpecification": "BS0385-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P0479",
+      "productName": "Clalen O2O2 D_Cloud Rose",
+      "liddingCode": "BS0385",
+      "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
+      "liddingSpecification": "BS0385-001",
       "requirementQty": 1,
       "bomLevel": 1,
       "statusCode": "S",
@@ -19100,5 +19166,5 @@
       "useYn": "Y"
     }
   ],
-  "changed": false
+  "changed": true
 }
