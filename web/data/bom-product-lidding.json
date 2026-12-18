@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-18T14:43:56+09:00",
-  "sourceSignature": "6b43d109523cce77f36782d10612ef9dbeb53ca80a215d084a063028594377b0",
+  "generatedAt": "2026-12-19T06:45:02+09:00",
+  "sourceSignature": "819f0cc4b37e592374888ad11cd47114cda134ccf015605db7630101c1b7a5a8",
   "productSourceCount": 1823,
-  "bomSourceCount": 30762,
+  "bomSourceCount": 30772,
   "activePProductCount": 1823,
   "productApiFilterApplied": true,
   "bomApiFilterApplied": false,
   "bomApiFilterReason": "BOM API supports exact gd_cd only; P-prefix + level-1 BS lidding filters are applied locally",
   "storageScope": "active P-code + level-1 active BS lidding only",
-  "mappingCount": 1741,
-  "mappedProductCount": 1741,
+  "mappingCount": 1742,
+  "mappedProductCount": 1742,
   "liddingCodeCount": 254,
   "specificationVersionCount": 254,
-  "unmappedProductCount": 82,
+  "unmappedProductCount": 81,
   "rows": [
     {
       "productCode": "P0001",
@@ -7654,6 +7654,17 @@
       "liddingCode": "BS0369",
       "liddingName": "알루미늄리드지 (브라질 1dayBLISTER SIHY 45 A MONTHLY)",
       "liddingSpecification": "BS0369-001",
+      "requirementQty": 1,
+      "bomLevel": 1,
+      "statusCode": "S",
+      "useYn": "Y"
+    },
+    {
+      "productCode": "P1372",
+      "productName": "PIA D_Cool Topaz _55% UV 14.2",
+      "liddingCode": "BS0073",
+      "liddingName": "알루미늄리드지 (일본 PIA 1day 55%)_유광 코팅",
+      "liddingSpecification": "BS0073-002",
       "requirementQty": 1,
       "bomLevel": 1,
       "statusCode": "S",
@@ -19166,5 +19177,5 @@
       "useYn": "Y"
     }
   ],
-  "changed": false
+  "changed": true
 }
