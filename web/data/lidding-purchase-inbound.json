@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-20T14:42:01+09:00",
-  "queryDate": "2026-12-20 14:42",
-  "dateFrom": "2026-10-20",
-  "dateTo": "2026-12-20",
+  "collectedAt": "2026-12-21T06:43:07+09:00",
+  "queryDate": "2026-12-21 06:43",
+  "dateFrom": "2026-10-21",
+  "dateTo": "2026-12-21",
   "historyWindow": "recent two months",
   "excludedRows": [
     {
@@ -39,15 +39,15 @@
     "requests": "itm_cd=BS, not_ordered=1",
     "orders": "itm_cd=BS, open_only=1"
   },
-  "requestSourceRowCount": 1,
+  "requestSourceRowCount": 0,
   "purchaseOrderSourceRowCount": 48,
-  "matchedLiddingRequestRows": 1,
+  "matchedLiddingRequestRows": 0,
   "matchedLiddingPurchaseOrderRows": 32,
   "openLiddingItemCount": 22,
   "inboundWaitItemCount": 22,
-  "purchaseWaitItemCount": 1,
+  "purchaseWaitItemCount": 0,
   "inboundWaitTotal": 22132530,
-  "purchaseWaitTotal": 100000,
+  "purchaseWaitTotal": 0,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
   "includedMissingRequestNoRows": 2,
@@ -759,9 +759,9 @@
       ]
     },
     {
-      "requestQty": 100000,
+      "requestQty": 0,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 100000,
+      "purchaseWaitQty": 0,
       "purchaseOrderQty": 500000,
       "provisionalReceiptQty": 0,
       "receivedQty": 0,
@@ -771,22 +771,12 @@
       "itemCode": "BS0354",
       "itemName": "알루미늄리드지 (PIA_1D 55% CoFANCY 리드지)",
       "specification": "BS0354-001",
-      "openRequestCount": 1,
+      "openRequestCount": 0,
       "openPurchaseOrderCount": 1,
-      "nextRequestedDeliveryDate": "2026-10-29",
+      "nextRequestedDeliveryDate": null,
       "nextOrderDeliveryDate": "2026-12-22",
-      "nextDeliveryDate": "2026-10-29",
-      "requests": [
-        {
-          "requestNo": "PR-2610200004",
-          "requestSeq": 1,
-          "requestDate": "2026-10-20",
-          "requestedDeliveryDate": "2026-10-29",
-          "requestQty": 100000,
-          "purchaseOrderQty": 0,
-          "purchaseWaitQty": 100000
-        }
-      ],
+      "nextDeliveryDate": "2026-12-22",
+      "requests": [],
       "purchaseOrders": [
         {
           "purchaseOrderNo": "PO-2612160005",
