@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-23T14:42:08+09:00",
-  "queryDate": "2026-12-23 14:42",
-  "dateFrom": "2026-10-23",
-  "dateTo": "2026-12-23",
+  "collectedAt": "2026-12-24T06:43:20+09:00",
+  "queryDate": "2026-12-24 06:43",
+  "dateFrom": "2026-10-24",
+  "dateTo": "2026-12-24",
   "historyWindow": "recent two months",
   "excludedRows": [
     {
@@ -24,14 +24,6 @@
       "status": "강제완결",
       "quantity": 400000,
       "reason": "유효 미납 발주 아님"
-    },
-    {
-      "itemCode": "BS0059",
-      "specification": "BS0059-001",
-      "documentNo": "PO-2610230002",
-      "status": "강제완결",
-      "quantity": 41000,
-      "reason": "유효 미납 발주 아님"
     }
   ],
   "pendingApprovalTotal": 500000,
@@ -40,9 +32,9 @@
     "orders": "itm_cd=BS, open_only=1"
   },
   "requestSourceRowCount": 3,
-  "purchaseOrderSourceRowCount": 41,
+  "purchaseOrderSourceRowCount": 40,
   "matchedLiddingRequestRows": 1,
-  "matchedLiddingPurchaseOrderRows": 26,
+  "matchedLiddingPurchaseOrderRows": 25,
   "openLiddingItemCount": 22,
   "inboundWaitItemCount": 21,
   "purchaseWaitItemCount": 1,
@@ -234,7 +226,7 @@
       "purchaseWaitQty": 0,
       "purchaseOrderQty": 2000000,
       "provisionalReceiptQty": 1425000,
-      "receivedQty": 725000,
+      "receivedQty": 1425000,
       "inboundWaitQty": 575000,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
@@ -257,7 +249,7 @@
           "deliveryDate": "2026-12-22",
           "purchaseOrderQty": 2000000,
           "provisionalReceiptQty": 1425000,
-          "receivedQty": 725000,
+          "receivedQty": 1425000,
           "inboundWaitQty": 575000,
           "orderStatus": "납품진행",
           "supplierName": "피앤피 주식회사"
@@ -342,7 +334,7 @@
       "purchaseWaitQty": 0,
       "purchaseOrderQty": 4500000,
       "provisionalReceiptQty": 510500,
-      "receivedQty": 0,
+      "receivedQty": 510500,
       "inboundWaitQty": 3989500,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
@@ -365,7 +357,7 @@
           "deliveryDate": "2026-12-23",
           "purchaseOrderQty": 2500000,
           "provisionalReceiptQty": 510500,
-          "receivedQty": 0,
+          "receivedQty": 510500,
           "inboundWaitQty": 1989500,
           "orderStatus": "납품진행",
           "supplierName": "피앤피 주식회사"
