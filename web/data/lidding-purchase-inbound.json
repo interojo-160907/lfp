@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-24T14:43:07+09:00",
-  "queryDate": "2026-12-24 14:43",
-  "dateFrom": "2026-10-24",
-  "dateTo": "2026-12-24",
+  "collectedAt": "2026-12-25T06:44:13+09:00",
+  "queryDate": "2026-12-25 06:44",
+  "dateFrom": "2026-10-25",
+  "dateTo": "2026-12-25",
   "historyWindow": "recent two months",
   "excludedRows": [
     {
@@ -26,24 +26,24 @@
       "reason": "유효 미납 발주 아님"
     }
   ],
-  "pendingApprovalTotal": 500000,
+  "pendingApprovalTotal": 0,
   "apiFilters": {
     "requests": "itm_cd=BS, not_ordered=1",
     "orders": "itm_cd=BS, open_only=1"
   },
-  "requestSourceRowCount": 3,
-  "purchaseOrderSourceRowCount": 39,
-  "matchedLiddingRequestRows": 1,
-  "matchedLiddingPurchaseOrderRows": 25,
-  "openLiddingItemCount": 22,
+  "requestSourceRowCount": 0,
+  "purchaseOrderSourceRowCount": 42,
+  "matchedLiddingRequestRows": 0,
+  "matchedLiddingPurchaseOrderRows": 26,
+  "openLiddingItemCount": 21,
   "inboundWaitItemCount": 21,
-  "purchaseWaitItemCount": 1,
-  "inboundWaitTotal": 15662530,
-  "purchaseWaitTotal": 500000,
+  "purchaseWaitItemCount": 0,
+  "inboundWaitTotal": 15631530,
+  "purchaseWaitTotal": 0,
   "excludedMissingRequestNoRows": 0,
   "excludedMissingRequestNoQty": 0,
-  "includedMissingRequestNoRows": 3,
-  "includedMissingRequestNoQty": 152000,
+  "includedMissingRequestNoRows": 4,
+  "includedMissingRequestNoQty": 171000,
   "formula": {
     "inboundWait": "sum(rem_qty) where stat_bc_nm in (발주, 납품진행), regardless of req_no or rmks",
     "purchaseWait": "sum(not_inqty) where stat_bc_nm in (의뢰, 완료)",
@@ -58,46 +58,10 @@
     "inboundWaitTotalReconciled": true,
     "purchaseWaitTotalReconciled": true,
     "matchingBasis": "inventory or BOM: item_code + specification",
-    "bomOnlyMatchedRequestRows": 1,
-    "bomOnlyMatchedPurchaseOrderRows": 2
+    "bomOnlyMatchedRequestRows": 0,
+    "bomOnlyMatchedPurchaseOrderRows": 3
   },
   "items": [
-    {
-      "requestQty": 0,
-      "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 0,
-      "purchaseOrderQty": 500000,
-      "provisionalReceiptQty": 0,
-      "receivedQty": 0,
-      "inboundWaitQty": 500000,
-      "pendingApprovalQty": 0,
-      "pendingRequests": [],
-      "itemCode": "BS0031",
-      "itemName": "알루미늄리드지 (원데이-MPG&E)_유광 코팅",
-      "specification": "BS0031-004",
-      "openRequestCount": 0,
-      "openPurchaseOrderCount": 1,
-      "nextRequestedDeliveryDate": null,
-      "nextOrderDeliveryDate": "2026-12-22",
-      "nextDeliveryDate": "2026-12-22",
-      "requests": [],
-      "purchaseOrders": [
-        {
-          "purchaseOrderNo": "PO-2612160004",
-          "purchaseOrderSeq": 1,
-          "purchaseOrderDate": "2026-12-16",
-          "requestNo": "PR-2612160007",
-          "requestSeq": 1,
-          "deliveryDate": "2026-12-22",
-          "purchaseOrderQty": 500000,
-          "provisionalReceiptQty": 0,
-          "receivedQty": 0,
-          "inboundWaitQty": 500000,
-          "orderStatus": "발주",
-          "supplierName": "주식회사 삼영특수인쇄"
-        }
-      ]
-    },
     {
       "requestQty": 0,
       "requestPurchaseOrderQty": 0,
@@ -333,9 +297,9 @@
       "requestPurchaseOrderQty": 0,
       "purchaseWaitQty": 0,
       "purchaseOrderQty": 4500000,
-      "provisionalReceiptQty": 510500,
-      "receivedQty": 510500,
-      "inboundWaitQty": 3989500,
+      "provisionalReceiptQty": 560500,
+      "receivedQty": 515500,
+      "inboundWaitQty": 3939500,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
       "itemCode": "BS0073",
@@ -356,9 +320,9 @@
           "requestSeq": 3,
           "deliveryDate": "2026-12-23",
           "purchaseOrderQty": 2500000,
-          "provisionalReceiptQty": 510500,
-          "receivedQty": 510500,
-          "inboundWaitQty": 1989500,
+          "provisionalReceiptQty": 560500,
+          "receivedQty": 515500,
+          "inboundWaitQty": 1939500,
           "orderStatus": "납품진행",
           "supplierName": "피앤피 주식회사"
         },
@@ -562,17 +526,17 @@
       "requestQty": 0,
       "requestPurchaseOrderQty": 0,
       "purchaseWaitQty": 0,
-      "purchaseOrderQty": 2000000,
+      "purchaseOrderQty": 2019000,
       "provisionalReceiptQty": 1863000,
       "receivedQty": 1863000,
-      "inboundWaitQty": 137000,
+      "inboundWaitQty": 156000,
       "pendingApprovalQty": 0,
       "pendingRequests": [],
       "itemCode": "BS0333",
       "itemName": "알루미늄리드지 (Monthly_무지) (80mm)",
       "specification": "BS0333-001",
       "openRequestCount": 0,
-      "openPurchaseOrderCount": 1,
+      "openPurchaseOrderCount": 2,
       "nextRequestedDeliveryDate": null,
       "nextOrderDeliveryDate": "2026-12-04",
       "nextDeliveryDate": "2026-12-04",
@@ -590,6 +554,20 @@
           "receivedQty": 1863000,
           "inboundWaitQty": 137000,
           "orderStatus": "납품진행",
+          "supplierName": "주식회사 삼영특수인쇄"
+        },
+        {
+          "purchaseOrderNo": "PO-2612240008",
+          "purchaseOrderSeq": 1,
+          "purchaseOrderDate": "2026-12-24",
+          "requestNo": "",
+          "requestSeq": null,
+          "deliveryDate": "2026-12-24",
+          "purchaseOrderQty": 19000,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 19000,
+          "orderStatus": "발주",
           "supplierName": "주식회사 삼영특수인쇄"
         }
       ]
@@ -861,42 +839,40 @@
       ]
     },
     {
-      "requestQty": 500000,
+      "requestQty": 0,
       "requestPurchaseOrderQty": 0,
-      "purchaseWaitQty": 500000,
-      "purchaseOrderQty": 0,
+      "purchaseWaitQty": 0,
+      "purchaseOrderQty": 500000,
       "provisionalReceiptQty": 0,
       "receivedQty": 0,
-      "inboundWaitQty": 0,
-      "pendingApprovalQty": 500000,
-      "pendingRequests": [
-        {
-          "requestNo": "PR-2612220002",
-          "requestSeq": 1,
-          "quantity": 500000,
-          "status": "기안"
-        }
-      ],
+      "inboundWaitQty": 500000,
+      "pendingApprovalQty": 0,
+      "pendingRequests": [],
       "itemCode": "BS0385",
       "itemName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
       "specification": "BS0385-001",
-      "openRequestCount": 1,
-      "openPurchaseOrderCount": 0,
-      "nextRequestedDeliveryDate": "2027-01-08",
-      "nextOrderDeliveryDate": null,
+      "openRequestCount": 0,
+      "openPurchaseOrderCount": 1,
+      "nextRequestedDeliveryDate": null,
+      "nextOrderDeliveryDate": "2027-01-08",
       "nextDeliveryDate": "2027-01-08",
-      "requests": [
+      "requests": [],
+      "purchaseOrders": [
         {
+          "purchaseOrderNo": "PO-2612240006",
+          "purchaseOrderSeq": 1,
+          "purchaseOrderDate": "2026-12-24",
           "requestNo": "PR-2612220002",
           "requestSeq": 1,
-          "requestDate": "2026-12-22",
-          "requestedDeliveryDate": "2027-01-08",
-          "requestQty": 500000,
-          "purchaseOrderQty": 0,
-          "purchaseWaitQty": 500000
+          "deliveryDate": "2027-01-08",
+          "purchaseOrderQty": 500000,
+          "provisionalReceiptQty": 0,
+          "receivedQty": 0,
+          "inboundWaitQty": 500000,
+          "orderStatus": "발주",
+          "supplierName": "피앤피 주식회사"
         }
-      ],
-      "purchaseOrders": []
+      ]
     }
   ]
 }
