@@ -1,11 +1,11 @@
 {
-  "snapshotAt": "2026-12-31T06:37:42+09:00",
-  "scope": "support",
-  "reason": "regular_16h",
+  "snapshotAt": "2026-12-31T07:20:51+09:00",
+  "scope": "all",
+  "reason": "aps_changed",
   "channels": {
     "aps": {
-      "generatedAt": "2026-12-30T14:36:59+09:00",
-      "sourceRefreshedAt": "2026-12-30 14:23:43",
+      "generatedAt": "2026-12-31T07:20:51+09:00",
+      "sourceRefreshedAt": "2026-12-31 06:54:45",
       "apiFilters": {
         "oper": "55"
       },
@@ -13,16 +13,16 @@
       "quantityField": "backward_qty",
       "processName": "접착/멸균",
       "pCodeFilter": "item_id P + 4 digits",
-      "sourceRowCount": 10667,
-      "sourceTotalQty": 33402074.0,
-      "pCodeDemandRows": 470,
+      "sourceRowCount": 10717,
+      "sourceTotalQty": 33550137.0,
+      "pCodeDemandRows": 471,
       "categoryTotals": {
-        "해외": 13771609,
+        "해외": 13911459,
         "PB": 283232,
         "국내": 1404583,
-        "안전재고": 17942650
+        "안전재고": 17950863
       },
-      "liddingRequirementCount": 84,
+      "liddingRequirementCount": 85,
       "unmatchedPCodes": [
         "P1205",
         "P4201"
@@ -45,16 +45,16 @@
           "liddingCode": "BS0005",
           "liddingSpecification": "BS0005-002",
           "liddingName": "알루미늄리드지 (Monthly_무지)",
-          "productionRequiredQty": 2072367,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 2078793,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 47,
           "dueDateFrom": "2027-01-05",
           "dueDateTo": "2027-03-10",
           "categoryQuantities": {
-            "해외": 54881,
+            "해외": 55169,
             "PB": 0,
             "국내": 0,
-            "안전재고": 2017486
+            "안전재고": 2023624
           },
           "salesOrders": [
             {
@@ -2170,6 +2170,18 @@
               "productionRequiredQty": 31
             },
             {
+              "pCode": "P1230",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "AR0228_202612300002_21_19",
+              "salesOrderNo": "202612300002",
+              "sequence": 21,
+              "initial": "AR0228",
+              "customerName": "MPG / E Kontaktlinse",
+              "dueDate": "2027-01-20",
+              "productionRequiredQty": 37
+            },
+            {
               "pCode": "P4202",
               "demandType": "이니셜",
               "demandCategory": "해외",
@@ -3058,6 +3070,102 @@
               "productionRequiredQty": 471
             },
             {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_8_32",
+              "salesOrderNo": "202612300011",
+              "sequence": 8,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 1
+            },
+            {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_8_75",
+              "salesOrderNo": "202612300011",
+              "sequence": 8,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 4
+            },
+            {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_9_118",
+              "salesOrderNo": "202612300011",
+              "sequence": 9,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 43
+            },
+            {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_9_12",
+              "salesOrderNo": "202612300011",
+              "sequence": 9,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 12
+            },
+            {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_9_125",
+              "salesOrderNo": "202612300011",
+              "sequence": 9,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 6
+            },
+            {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_9_179",
+              "salesOrderNo": "202612300011",
+              "sequence": 9,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 6
+            },
+            {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_9_187",
+              "salesOrderNo": "202612300011",
+              "sequence": 9,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 12
+            },
+            {
+              "pCode": "P0575",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "HW0632_202612300011_9_251",
+              "salesOrderNo": "202612300011",
+              "sequence": 9,
+              "initial": "HW0632",
+              "customerName": "Marshal Intergroup",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 6
+            },
+            {
               "pCode": "P1201",
               "demandType": "이니셜",
               "demandCategory": "해외",
@@ -3175,7 +3283,7 @@
               "initial": "D2022",
               "customerName": "Calen Trading JSC",
               "dueDate": "2027-01-25",
-              "productionRequiredQty": 75
+              "productionRequiredQty": 93
             },
             {
               "pCode": "P0575",
@@ -3187,7 +3295,7 @@
               "initial": "D2022",
               "customerName": "Calen Trading JSC",
               "dueDate": "2027-01-25",
-              "productionRequiredQty": 31
+              "productionRequiredQty": 43
             },
             {
               "pCode": "P0575",
@@ -3853,6 +3961,18 @@
               "pCode": "P1230",
               "demandType": "이니셜",
               "demandCategory": "해외",
+              "demandId": "MK0420_202612210279_20_3466",
+              "salesOrderNo": "202612210279",
+              "sequence": 20,
+              "initial": "MK0420",
+              "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
+              "dueDate": "2027-01-30",
+              "productionRequiredQty": 2
+            },
+            {
+              "pCode": "P1230",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
               "demandId": "MK0420_202612210279_20_721",
               "salesOrderNo": "202612210279",
               "sequence": 20,
@@ -3908,6 +4028,18 @@
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
               "productionRequiredQty": 50
+            },
+            {
+              "pCode": "P1230",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "MK0420_202612210279_33_1184",
+              "salesOrderNo": "202612210279",
+              "sequence": 33,
+              "initial": "MK0420",
+              "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
+              "dueDate": "2027-01-30",
+              "productionRequiredQty": 12
             },
             {
               "pCode": "P1230",
@@ -4003,7 +4135,7 @@
               "initial": "MK0420",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 50
+              "productionRequiredQty": 87
             },
             {
               "pCode": "P1230",
@@ -4051,7 +4183,7 @@
               "initial": "MK0420",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 81
+              "productionRequiredQty": 74
             },
             {
               "pCode": "P1230",
@@ -4279,7 +4411,7 @@
               "initial": "MK0420",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 6
+              "productionRequiredQty": 25
             },
             {
               "pCode": "P1230",
@@ -4375,7 +4507,7 @@
               "initial": "MK0420",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 62
+              "productionRequiredQty": 56
             },
             {
               "pCode": "P1230",
@@ -4483,7 +4615,7 @@
               "initial": "MK0420",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 62
+              "productionRequiredQty": 74
             },
             {
               "pCode": "P1230",
@@ -4760,6 +4892,18 @@
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
               "productionRequiredQty": 12
+            },
+            {
+              "pCode": "P1230",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "MK0420_202612210279_33_4227",
+              "salesOrderNo": "202612210279",
+              "sequence": 33,
+              "initial": "MK0420",
+              "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
+              "dueDate": "2027-01-30",
+              "productionRequiredQty": 6
             },
             {
               "pCode": "P1230",
@@ -5119,7 +5263,7 @@
               "initial": "MK0421",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 31
+              "productionRequiredQty": 34
             },
             {
               "pCode": "P1230",
@@ -5131,7 +5275,7 @@
               "initial": "MK0421",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 16
+              "productionRequiredQty": 12
             },
             {
               "pCode": "P1230",
@@ -5168,6 +5312,18 @@
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
               "productionRequiredQty": 65
+            },
+            {
+              "pCode": "P1230",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "MK0421_202612210280_33_1629",
+              "salesOrderNo": "202612210280",
+              "sequence": 33,
+              "initial": "MK0421",
+              "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
+              "dueDate": "2027-01-30",
+              "productionRequiredQty": 3
             },
             {
               "pCode": "P1230",
@@ -5275,7 +5431,7 @@
               "initial": "MK0421",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 9
+              "productionRequiredQty": 34
             },
             {
               "pCode": "P1230",
@@ -5419,7 +5575,7 @@
               "initial": "MK0421",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 6
+              "productionRequiredQty": 3
             },
             {
               "pCode": "P1230",
@@ -5539,7 +5695,7 @@
               "initial": "MK0421",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 9
+              "productionRequiredQty": 16
             },
             {
               "pCode": "P1230",
@@ -5563,7 +5719,7 @@
               "initial": "MK0421",
               "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
               "dueDate": "2027-01-30",
-              "productionRequiredQty": 31
+              "productionRequiredQty": 50
             },
             {
               "pCode": "P1230",
@@ -6074,6 +6230,18 @@
               "demandType": "이니셜",
               "demandCategory": "해외",
               "demandId": "MK0421_202612210280_33_4067",
+              "salesOrderNo": "202612210280",
+              "sequence": 33,
+              "initial": "MK0421",
+              "customerName": "Central Oftalmica Com Ind e Serv Ltda.",
+              "dueDate": "2027-01-30",
+              "productionRequiredQty": 6
+            },
+            {
+              "pCode": "P1230",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "MK0421_202612210280_33_4210",
               "salesOrderNo": "202612210280",
               "sequence": 33,
               "initial": "MK0421",
@@ -6943,7 +7111,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 478
+              "productionRequiredQty": 484
             },
             {
               "pCode": "P1230",
@@ -7039,7 +7207,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 460
+              "productionRequiredQty": 473
             },
             {
               "pCode": "P1230",
@@ -7447,7 +7615,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 313
+              "productionRequiredQty": 317
             },
             {
               "pCode": "P1230",
@@ -7483,7 +7651,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 82
+              "productionRequiredQty": 113
             },
             {
               "pCode": "P1230",
@@ -7651,7 +7819,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 185
+              "productionRequiredQty": 198
             },
             {
               "pCode": "P1230",
@@ -7915,7 +8083,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 496
+              "productionRequiredQty": 508
             },
             {
               "pCode": "P1230",
@@ -8623,7 +8791,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 4686
+              "productionRequiredQty": 4897
             },
             {
               "pCode": "P1245",
@@ -8635,7 +8803,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 8735
+              "productionRequiredQty": 8936
             },
             {
               "pCode": "P1245",
@@ -8647,7 +8815,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 3059
+              "productionRequiredQty": 3210
             },
             {
               "pCode": "P1245",
@@ -8659,7 +8827,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 327
+              "productionRequiredQty": 397
             },
             {
               "pCode": "P1245",
@@ -8671,7 +8839,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 72
+              "productionRequiredQty": 314
             },
             {
               "pCode": "P1246",
@@ -8959,7 +9127,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 216
+              "productionRequiredQty": 219
             },
             {
               "pCode": "P3502",
@@ -9007,7 +9175,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 78
+              "productionRequiredQty": 90
             },
             {
               "pCode": "P3502",
@@ -9055,7 +9223,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 224
+              "productionRequiredQty": 230
             },
             {
               "pCode": "P3502",
@@ -9091,7 +9259,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 240
+              "productionRequiredQty": 265
             },
             {
               "pCode": "P3502",
@@ -9175,7 +9343,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 130
+              "productionRequiredQty": 137
             },
             {
               "pCode": "P3502",
@@ -9200,6 +9368,18 @@
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 1032
+            },
+            {
+              "pCode": "P3502",
+              "demandType": "안전(해외)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(해외)_R202612100002_11_131",
+              "salesOrderNo": "R202612100002",
+              "sequence": 11,
+              "initial": "안전(해외)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 4
             },
             {
               "pCode": "P3502",
@@ -9235,7 +9415,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 425
+              "productionRequiredQty": 429
             },
             {
               "pCode": "P3502",
@@ -9271,7 +9451,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 71
+              "productionRequiredQty": 78
             },
             {
               "pCode": "P3502",
@@ -9283,7 +9463,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 322
+              "productionRequiredQty": 337
             },
             {
               "pCode": "P3502",
@@ -9367,7 +9547,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 95
+              "productionRequiredQty": 111
             },
             {
               "pCode": "P3502",
@@ -9451,7 +9631,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 333
+              "productionRequiredQty": 352
             },
             {
               "pCode": "P3502",
@@ -9499,7 +9679,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 31
+              "productionRequiredQty": 106
             },
             {
               "pCode": "P3502",
@@ -9511,7 +9691,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 445
+              "productionRequiredQty": 447
             },
             {
               "pCode": "P3502",
@@ -9535,7 +9715,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 7
+              "productionRequiredQty": 9
             },
             {
               "pCode": "P3502",
@@ -9547,7 +9727,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 880
+              "productionRequiredQty": 897
             },
             {
               "pCode": "P3502",
@@ -9583,7 +9763,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 418
+              "productionRequiredQty": 431
             },
             {
               "pCode": "P3502",
@@ -9595,7 +9775,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 75
+              "productionRequiredQty": 81
             },
             {
               "pCode": "P3502",
@@ -9631,7 +9811,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 642
+              "productionRequiredQty": 654
             },
             {
               "pCode": "P3502",
@@ -9656,6 +9836,18 @@
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 127
+            },
+            {
+              "pCode": "P3502",
+              "demandType": "안전(해외)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(해외)_R202612100002_11_174",
+              "salesOrderNo": "R202612100002",
+              "sequence": 11,
+              "initial": "안전(해외)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 23
             },
             {
               "pCode": "P3502",
@@ -9751,7 +9943,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 798
+              "productionRequiredQty": 823
             },
             {
               "pCode": "P3502",
@@ -9775,7 +9967,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 636
+              "productionRequiredQty": 641
             },
             {
               "pCode": "P3502",
@@ -9811,7 +10003,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 981
+              "productionRequiredQty": 988
             },
             {
               "pCode": "P3502",
@@ -9859,7 +10051,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 633
+              "productionRequiredQty": 635
             },
             {
               "pCode": "P3502",
@@ -9943,7 +10135,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 100
+              "productionRequiredQty": 109
             },
             {
               "pCode": "P3502",
@@ -9979,7 +10171,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 939
+              "productionRequiredQty": 942
             },
             {
               "pCode": "P3502",
@@ -10015,7 +10207,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 180
+              "productionRequiredQty": 205
             },
             {
               "pCode": "P3502",
@@ -10027,7 +10219,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 209
+              "productionRequiredQty": 215
             },
             {
               "pCode": "P3502",
@@ -10075,7 +10267,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 37
+              "productionRequiredQty": 43
             },
             {
               "pCode": "P3502",
@@ -10099,7 +10291,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 793
+              "productionRequiredQty": 799
             },
             {
               "pCode": "P3502",
@@ -10111,7 +10303,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 233
+              "productionRequiredQty": 290
             },
             {
               "pCode": "P3502",
@@ -10159,7 +10351,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 395
+              "productionRequiredQty": 396
             },
             {
               "pCode": "P3502",
@@ -10219,7 +10411,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 506
+              "productionRequiredQty": 509
             },
             {
               "pCode": "P3502",
@@ -10267,7 +10459,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 177
+              "productionRequiredQty": 183
             },
             {
               "pCode": "P3502",
@@ -10387,7 +10579,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 1007
+              "productionRequiredQty": 1010
             },
             {
               "pCode": "P3502",
@@ -10459,7 +10651,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 512
+              "productionRequiredQty": 516
             },
             {
               "pCode": "P3502",
@@ -10519,7 +10711,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 379
+              "productionRequiredQty": 382
             },
             {
               "pCode": "P3502",
@@ -10543,7 +10735,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 504
+              "productionRequiredQty": 508
             },
             {
               "pCode": "P3502",
@@ -10771,7 +10963,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 505
+              "productionRequiredQty": 507
             },
             {
               "pCode": "P3502",
@@ -11047,7 +11239,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 62
+              "productionRequiredQty": 81
             },
             {
               "pCode": "P3502",
@@ -11131,7 +11323,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 411
+              "productionRequiredQty": 423
             },
             {
               "pCode": "P3502",
@@ -11167,7 +11359,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 97
+              "productionRequiredQty": 116
             },
             {
               "pCode": "P3502",
@@ -11203,7 +11395,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 290
+              "productionRequiredQty": 302
             },
             {
               "pCode": "P3502",
@@ -11239,7 +11431,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 146
+              "productionRequiredQty": 147
             },
             {
               "pCode": "P3502",
@@ -11300,6 +11492,18 @@
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 258
+            },
+            {
+              "pCode": "P3502",
+              "demandType": "안전(해외)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(해외)_R202612100002_11_66",
+              "salesOrderNo": "R202612100002",
+              "sequence": 11,
+              "initial": "안전(해외)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 2
             },
             {
               "pCode": "P3502",
@@ -11371,7 +11575,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 212
+              "productionRequiredQty": 233
             },
             {
               "pCode": "P3502",
@@ -11383,7 +11587,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 34
+              "productionRequiredQty": 47
             },
             {
               "pCode": "P3502",
@@ -11407,7 +11611,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 168
+              "productionRequiredQty": 169
             },
             {
               "pCode": "P3502",
@@ -11419,7 +11623,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 212
+              "productionRequiredQty": 213
             },
             {
               "pCode": "P3502",
@@ -11467,7 +11671,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 181
+              "productionRequiredQty": 187
             },
             {
               "pCode": "P3502",
@@ -11503,7 +11707,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 322
+              "productionRequiredQty": 328
             },
             {
               "pCode": "P3502",
@@ -11527,7 +11731,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 465
+              "productionRequiredQty": 477
             },
             {
               "pCode": "P3502",
@@ -11551,7 +11755,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 58
+              "productionRequiredQty": 63
             },
             {
               "pCode": "P3502",
@@ -11587,7 +11791,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 361
+              "productionRequiredQty": 362
             },
             {
               "pCode": "P3502",
@@ -12415,7 +12619,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 11733
+              "productionRequiredQty": 12246
             },
             {
               "pCode": "P1245",
@@ -12427,7 +12631,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 4025
+              "productionRequiredQty": 4116
             },
             {
               "pCode": "P1245",
@@ -12463,7 +12667,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 34998
+              "productionRequiredQty": 35411
             },
             {
               "pCode": "P1245",
@@ -12475,7 +12679,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 16958
+              "productionRequiredQty": 17260
             },
             {
               "pCode": "P1245",
@@ -12487,7 +12691,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 12386
+              "productionRequiredQty": 12567
             },
             {
               "pCode": "P1245",
@@ -12499,7 +12703,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 15045
+              "productionRequiredQty": 15286
             },
             {
               "pCode": "P1245",
@@ -12511,7 +12715,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 6999
+              "productionRequiredQty": 7311
             },
             {
               "pCode": "P1245",
@@ -12523,7 +12727,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 11968
+              "productionRequiredQty": 12189
             },
             {
               "pCode": "P1245",
@@ -12547,7 +12751,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 489
+              "productionRequiredQty": 670
             },
             {
               "pCode": "P1245",
@@ -12559,7 +12763,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 1220
+              "productionRequiredQty": 1462
             },
             {
               "pCode": "P1245",
@@ -12571,7 +12775,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 4296
+              "productionRequiredQty": 4507
             },
             {
               "pCode": "P1245",
@@ -12595,7 +12799,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 2190
+              "productionRequiredQty": 2240
             },
             {
               "pCode": "P1245",
@@ -12607,7 +12811,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 3318
+              "productionRequiredQty": 3388
             },
             {
               "pCode": "P1245",
@@ -12619,7 +12823,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 63
+              "productionRequiredQty": 114
             },
             {
               "pCode": "P1245",
@@ -12631,7 +12835,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 3752
+              "productionRequiredQty": 3843
             },
             {
               "pCode": "P1245",
@@ -12643,7 +12847,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 1873
+              "productionRequiredQty": 1903
             },
             {
               "pCode": "P1245",
@@ -12655,7 +12859,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 5443
+              "productionRequiredQty": 5543
             },
             {
               "pCode": "P1245",
@@ -12667,7 +12871,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 7391
+              "productionRequiredQty": 7723
             },
             {
               "pCode": "P1245",
@@ -12679,7 +12883,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 34691
+              "productionRequiredQty": 34903
             },
             {
               "pCode": "P1245",
@@ -12691,7 +12895,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 26437
+              "productionRequiredQty": 26799
             },
             {
               "pCode": "P1245",
@@ -12703,7 +12907,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 11468
+              "productionRequiredQty": 11709
             },
             {
               "pCode": "P1245",
@@ -12715,7 +12919,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 14346
+              "productionRequiredQty": 14507
             },
             {
               "pCode": "P4218",
@@ -16215,13 +16419,13 @@
           "liddingCode": "BS0007",
           "liddingSpecification": "BS0007-001",
           "liddingName": "알루미늄리드지 (원데이-데일리)_유광 코팅",
-          "productionRequiredQty": 138410,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 138470,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-15",
           "dueDateTo": "2027-02-01",
           "categoryQuantities": {
-            "해외": 138410,
+            "해외": 138470,
             "PB": 0,
             "국내": 0,
             "안전재고": 0
@@ -16543,6 +16747,18 @@
               "pCode": "P0236",
               "demandType": "이니셜",
               "demandCategory": "해외",
+              "demandId": "HW0624_202612290016_7_37",
+              "salesOrderNo": "202612290016",
+              "sequence": 7,
+              "initial": "HW0624",
+              "customerName": "KODANO S.A.",
+              "dueDate": "2027-02-01",
+              "productionRequiredQty": 60
+            },
+            {
+              "pCode": "P0236",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
               "demandId": "HW0624_202612290016_7_4",
               "salesOrderNo": "202612290016",
               "sequence": 7,
@@ -16606,7 +16822,7 @@
           "liddingSpecification": "BS0031-004",
           "liddingName": "알루미늄리드지 (원데이-MPG&E)_유광 코팅",
           "productionRequiredQty": 5223,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-20",
@@ -16732,7 +16948,7 @@
           "liddingSpecification": "BS0036-001",
           "liddingName": "알루미늄리드지 (PIA 1Day)_유광 코팅",
           "productionRequiredQty": 454063,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 28,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-31",
@@ -19834,7 +20050,7 @@
           "liddingSpecification": "BS0039-002",
           "liddingName": "알루미늄리드지 (신시아 2week UV)_유광 코팅",
           "productionRequiredQty": 2035,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-20",
@@ -19960,7 +20176,7 @@
           "liddingSpecification": "BS0048-001",
           "liddingName": "알루미늄리드지 (Metha Daily)_유광 코팅",
           "productionRequiredQty": 40178,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-02-01",
           "dueDateTo": "2027-02-01",
@@ -20158,7 +20374,7 @@
           "liddingSpecification": "BS0049-002",
           "liddingName": "알루미늄리드지 (신시아_원데이UV모이스쳐)_무광 코팅",
           "productionRequiredQty": 16304,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-12",
@@ -20307,8 +20523,8 @@
           "liddingCode": "BS0050",
           "liddingSpecification": "BS0050-002",
           "liddingName": "알루미늄리드지 (Iris_수지그레이)_무광 코팅",
-          "productionRequiredQty": 375335,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 374940,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-01-22",
           "dueDateTo": "2027-01-31",
@@ -20316,7 +20532,7 @@
             "해외": 0,
             "PB": 0,
             "국내": 0,
-            "안전재고": 375335
+            "안전재고": 374940
           },
           "salesOrders": [
             {
@@ -20407,42 +20623,6 @@
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_3_19",
-              "salesOrderNo": "R202612160003",
-              "sequence": 3,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 3467
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_3_21",
-              "salesOrderNo": "R202612160003",
-              "sequence": 3,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 7329
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_3_23",
-              "salesOrderNo": "R202612160003",
-              "sequence": 3,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 3832
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_3_3",
               "salesOrderNo": "R202612160003",
               "sequence": 3,
@@ -20479,13 +20659,181 @@
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_1",
+              "demandId": "안전(국내)_R202612160003_4_15",
               "salesOrderNo": "R202612160003",
               "sequence": 4,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 6478
+              "productionRequiredQty": 9489
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_17",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 20619
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_19",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 5565
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_23",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 7938
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_25",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 3558
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_35",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 35400
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_39",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 24816
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_43",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 18247
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_47",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 32480
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_49",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 20346
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_55",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 821
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_57",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 8303
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_59",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 5474
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_7",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 22627
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_9",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 6934
             },
             {
               "pCode": "P0230",
@@ -20503,49 +20851,61 @@
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_3_1",
+              "demandId": "안전(국내)_R202612160003_3_19",
               "salesOrderNo": "R202612160003",
               "sequence": 3,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 14963
+              "productionRequiredQty": 3467
             },
             {
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_15",
+              "demandId": "안전(국내)_R202612160003_3_21",
               "salesOrderNo": "R202612160003",
-              "sequence": 4,
+              "sequence": 3,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 9489
+              "productionRequiredQty": 7329
             },
             {
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_17",
+              "demandId": "안전(국내)_R202612160003_3_23",
               "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 20619
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_19",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
+              "sequence": 3,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 5565
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_3_25",
+              "salesOrderNo": "R202612160003",
+              "sequence": 3,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 1977
+            },
+            {
+              "pCode": "P0019",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_4_1",
+              "salesOrderNo": "R202612160003",
+              "sequence": 4,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 21441
             },
             {
               "pCode": "P0019",
@@ -20563,42 +20923,6 @@
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_23",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 7938
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_25",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 3558
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_35",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 35400
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_4_37",
               "salesOrderNo": "R202612160003",
               "sequence": 4,
@@ -20606,30 +20930,6 @@
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 13685
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_39",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 24816
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_43",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 18521
             },
             {
               "pCode": "P0019",
@@ -20647,30 +20947,6 @@
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_47",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 32480
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_49",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 22079
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_4_5",
               "salesOrderNo": "R202612160003",
               "sequence": 4,
@@ -20683,18 +20959,6 @@
               "pCode": "P0019",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_51",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 2098
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_4_53",
               "salesOrderNo": "R202612160003",
               "sequence": 4,
@@ -20702,66 +20966,6 @@
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 12773
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_55",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 821
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_57",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 8303
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_59",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 5474
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_7",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 22627
-            },
-            {
-              "pCode": "P0019",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_4_9",
-              "salesOrderNo": "R202612160003",
-              "sequence": 4,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 6934
             }
           ]
         },
@@ -20770,7 +20974,7 @@
           "liddingSpecification": "BS0053-002",
           "liddingName": "알루미늄리드지 (국내/중국 1-Day Soft)_무광 코팅",
           "productionRequiredQty": 133242,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2026-12-25",
           "dueDateTo": "2026-12-25",
@@ -21099,8 +21303,8 @@
           "liddingCode": "BS0054",
           "liddingSpecification": "BS0054-003",
           "liddingName": "알루미늄리드지 (국내/중국 원데이_아이리스)_무광 코팅",
-          "productionRequiredQty": 4227369,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 4230424,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 9,
           "dueDateFrom": "2026-12-18",
           "dueDateTo": "2027-01-31",
@@ -21108,7 +21312,7 @@
             "해외": 21266,
             "PB": 0,
             "국내": 334310,
-            "안전재고": 3871793
+            "안전재고": 3874848
           },
           "salesOrders": [
             {
@@ -22783,18 +22987,6 @@
               "pCode": "P0007",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612140002_11_4",
-              "salesOrderNo": "R202612140002",
-              "sequence": 11,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 132
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612140002_11_6",
               "salesOrderNo": "R202612140002",
               "sequence": 11,
@@ -23428,486 +23620,6 @@
               "productionRequiredQty": 15814
             },
             {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_17",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 66055
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_19",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 71347
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_21",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 62223
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_23",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 57844
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_25",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 38593
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_29",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 69522
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_31",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 62588
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_49",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 44432
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_51",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 1369
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_57",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 1916
-            },
-            {
-              "pCode": "P0010",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_5_59",
-              "salesOrderNo": "R202612160003",
-              "sequence": 5,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 2281
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_11",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 45071
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_13",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 42881
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_15",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 75909
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_17",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 41421
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_19",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 107294
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_21",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 40965
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_23",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 39779
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_25",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 47625
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_27",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 32845
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_29",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 22353
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_31",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 58026
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_33",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 47443
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_35",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 44523
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_37",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 45983
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_39",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 19160
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_41",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 7846
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_43",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 45801
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_45",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 912
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_47",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 78463
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_5",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 5657
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_51",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 32754
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_53",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 6660
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_55",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 19890
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_57",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 18795
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_59",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 22627
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_61",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 8759
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_63",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 21167
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_7",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 42425
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_6_9",
-              "salesOrderNo": "R202612160003",
-              "sequence": 6,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 42516
-            },
-            {
               "pCode": "P0007",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
@@ -24002,18 +23714,6 @@
               "customerName": "",
               "dueDate": "2027-01-22",
               "productionRequiredQty": 558
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_9_3",
-              "salesOrderNo": "R202612160003",
-              "sequence": 9,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 968
             },
             {
               "pCode": "P0007",
@@ -24283,18 +23983,6 @@
               "pCode": "P0007",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_11_4",
-              "salesOrderNo": "R202612160003",
-              "sequence": 11,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 132
-            },
-            {
-              "pCode": "P0007",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_11_6",
               "salesOrderNo": "R202612160003",
               "sequence": 11,
@@ -24511,6 +24199,78 @@
               "pCode": "P0010",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_17",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 66055
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_19",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 71347
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_21",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 62223
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_23",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 57844
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_25",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 38775
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_29",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 69522
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_5_3",
               "salesOrderNo": "R202612160003",
               "sequence": 5,
@@ -24518,6 +24278,18 @@
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 1277
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_31",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 62588
             },
             {
               "pCode": "P0010",
@@ -24619,6 +24391,54 @@
               "pCode": "P0010",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_49",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 44615
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_51",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 1369
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_57",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 1916
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_5_59",
+              "salesOrderNo": "R202612160003",
+              "sequence": 5,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 2281
+            },
+            {
+              "pCode": "P0010",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_5_7",
               "salesOrderNo": "R202612160003",
               "sequence": 5,
@@ -24643,6 +24463,126 @@
               "pCode": "P0007",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_11",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 45071
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_13",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 42881
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_15",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 75909
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_17",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 41421
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_19",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 107294
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_21",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 41786
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_23",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 40691
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_25",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 47625
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_27",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 32845
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_29",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 22353
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_6_3",
               "salesOrderNo": "R202612160003",
               "sequence": 6,
@@ -24650,6 +24590,234 @@
               "customerName": "",
               "dueDate": "2027-01-31",
               "productionRequiredQty": 2007
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_31",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 58026
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_33",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 47443
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_35",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 44523
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_37",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 45983
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_39",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 19160
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_41",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 7846
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_43",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 45801
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_45",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 912
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_47",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 78463
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_5",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 5657
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_51",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 33301
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_53",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 6660
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_55",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 19890
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_57",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 18795
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_59",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 22627
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_61",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 8759
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_63",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 21167
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_7",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 44067
+            },
+            {
+              "pCode": "P0007",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_6_9",
+              "salesOrderNo": "R202612160003",
+              "sequence": 6,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 42516
             }
           ]
         },
@@ -24658,7 +24826,7 @@
           "liddingSpecification": "BS0059-001",
           "liddingName": "알루미늄리드지 (Bella_1Day_컬러 리드지)_유광 코팅",
           "productionRequiredQty": 441431,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 8,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-31",
@@ -25084,7 +25252,7 @@
           "liddingSpecification": "BS0062-002",
           "liddingName": "알루미늄리드지 (일본 sincere Natural 1day Moisture)_유광 코팅",
           "productionRequiredQty": 289174,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-25",
@@ -25462,7 +25630,7 @@
           "liddingSpecification": "BS0072-002",
           "liddingName": "알루미늄리드지 (캐나다 PIA 1-DAY)_유광 코팅",
           "productionRequiredQty": 7045,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-20",
@@ -25588,7 +25756,7 @@
           "liddingSpecification": "BS0073-002",
           "liddingName": "알루미늄리드지 (일본 PIA 1day 55%)_유광 코팅",
           "productionRequiredQty": 1588718,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 71,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-31",
@@ -31437,8 +31605,8 @@
           "liddingCode": "BS0086",
           "liddingSpecification": "BS0086-001",
           "liddingName": "알루미늄리드지 (Iris_수지브라운)_무광 코팅",
-          "productionRequiredQty": 670914,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 669971,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2026-12-25",
           "dueDateTo": "2027-01-31",
@@ -31446,7 +31614,7 @@
             "해외": 0,
             "PB": 0,
             "국내": 5870,
-            "안전재고": 665044
+            "안전재고": 664101
           },
           "salesOrders": [
             {
@@ -31729,133 +31897,49 @@
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_11",
+              "demandId": "안전(국내)_R202612160003_7_1",
               "salesOrderNo": "R202612160003",
               "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 6934
+              "productionRequiredQty": 23965
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_17",
+              "demandId": "안전(국내)_R202612160003_8_1",
               "salesOrderNo": "R202612160003",
-              "sequence": 7,
+              "sequence": 8,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 11435
+              "productionRequiredQty": 18977
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_19",
+              "demandId": "안전(국내)_R202612160003_8_11",
               "salesOrderNo": "R202612160003",
-              "sequence": 7,
+              "sequence": 8,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 12773
+              "productionRequiredQty": 26641
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_29",
+              "demandId": "안전(국내)_R202612160003_8_17",
               "salesOrderNo": "R202612160003",
-              "sequence": 7,
+              "sequence": 8,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 17791
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_31",
-              "salesOrderNo": "R202612160003",
-              "sequence": 7,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 5353
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_33",
-              "salesOrderNo": "R202612160003",
-              "sequence": 7,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 3893
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_35",
-              "salesOrderNo": "R202612160003",
-              "sequence": 7,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 8029
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_37",
-              "salesOrderNo": "R202612160003",
-              "sequence": 7,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 5535
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_41",
-              "salesOrderNo": "R202612160003",
-              "sequence": 7,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 6447
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_7",
-              "salesOrderNo": "R202612160003",
-              "sequence": 7,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 8941
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_9",
-              "salesOrderNo": "R202612160003",
-              "sequence": 7,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-22",
-              "productionRequiredQty": 7116
+              "productionRequiredQty": 19890
             },
             {
               "pCode": "P3075",
@@ -31879,7 +31963,7 @@
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 14324
+              "productionRequiredQty": 9032
             },
             {
               "pCode": "P3075",
@@ -31891,7 +31975,43 @@
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 17791
+              "productionRequiredQty": 11496
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_29",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 18247
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_31",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 13138
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_33",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 24451
             },
             {
               "pCode": "P3075",
@@ -31933,13 +32053,61 @@
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_43",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 3923
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_45",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 2007
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_47",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 11496
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_49",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 13503
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
               "demandId": "안전(국내)_R202612160003_8_5",
               "salesOrderNo": "R202612160003",
               "sequence": 8,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-22",
-              "productionRequiredQty": 9945
+              "productionRequiredQty": 6843
             },
             {
               "pCode": "P3075",
@@ -31988,6 +32156,30 @@
               "customerName": "",
               "dueDate": "2027-01-22",
               "productionRequiredQty": 16788
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_59",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 14507
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_8_61",
+              "salesOrderNo": "R202612160003",
+              "sequence": 8,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-22",
+              "productionRequiredQty": 23448
             },
             {
               "pCode": "P3075",
@@ -32065,129 +32257,117 @@
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_7_1",
+              "demandId": "안전(국내)_R202612160003_7_11",
               "salesOrderNo": "R202612160003",
               "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 23965
+              "productionRequiredQty": 6934
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_1",
+              "demandId": "안전(국내)_R202612160003_7_13",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 18977
+              "productionRequiredQty": 2190
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_11",
+              "demandId": "안전(국내)_R202612160003_7_17",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 26641
+              "productionRequiredQty": 11435
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_13",
+              "demandId": "안전(국내)_R202612160003_7_19",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 2372
+              "productionRequiredQty": 12773
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_17",
+              "demandId": "안전(국내)_R202612160003_7_23",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 19890
+              "productionRequiredQty": 5048
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_27",
+              "demandId": "안전(국내)_R202612160003_7_25",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 274
+              "productionRequiredQty": 6174
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_29",
+              "demandId": "안전(국내)_R202612160003_7_29",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 27188
+              "productionRequiredQty": 26732
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_31",
+              "demandId": "안전(국내)_R202612160003_7_31",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 13138
+              "productionRequiredQty": 5353
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_33",
+              "demandId": "안전(국내)_R202612160003_7_33",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 24451
+              "productionRequiredQty": 3893
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_43",
+              "demandId": "안전(국내)_R202612160003_7_35",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
-              "initial": "안전(국내)",
-              "customerName": "",
-              "dueDate": "2027-01-31",
-              "productionRequiredQty": 3923
-            },
-            {
-              "pCode": "P3075",
-              "demandType": "안전(국내)",
-              "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_45",
-              "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
@@ -32197,49 +32377,73 @@
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_47",
+              "demandId": "안전(국내)_R202612160003_7_37",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 11496
+              "productionRequiredQty": 5535
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_49",
+              "demandId": "안전(국내)_R202612160003_7_39",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 13503
+              "productionRequiredQty": 5961
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_59",
+              "demandId": "안전(국내)_R202612160003_7_41",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 14507
+              "productionRequiredQty": 6447
             },
             {
               "pCode": "P3075",
               "demandType": "안전(국내)",
               "demandCategory": "안전재고",
-              "demandId": "안전(국내)_R202612160003_8_61",
+              "demandId": "안전(국내)_R202612160003_7_5",
               "salesOrderNo": "R202612160003",
-              "sequence": 8,
+              "sequence": 7,
               "initial": "안전(국내)",
               "customerName": "",
               "dueDate": "2027-01-31",
-              "productionRequiredQty": 23448
+              "productionRequiredQty": 3041
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_7_7",
+              "salesOrderNo": "R202612160003",
+              "sequence": 7,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 8941
+            },
+            {
+              "pCode": "P3075",
+              "demandType": "안전(국내)",
+              "demandCategory": "안전재고",
+              "demandId": "안전(국내)_R202612160003_7_9",
+              "salesOrderNo": "R202612160003",
+              "sequence": 7,
+              "initial": "안전(국내)",
+              "customerName": "",
+              "dueDate": "2027-01-31",
+              "productionRequiredQty": 7116
             }
           ]
         },
@@ -32248,7 +32452,7 @@
           "liddingSpecification": "BS0089-001",
           "liddingName": "알루미늄리드지 (일본 HOYA_LaFORTE 55%)_유광 코팅",
           "productionRequiredQty": 61,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -32278,7 +32482,7 @@
           "liddingSpecification": "BS0095-003",
           "liddingName": "알루미늄리드지 (러시아 Optic Center 1-Day GO 리드지)",
           "productionRequiredQty": 7124,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-15",
           "dueDateTo": "2027-01-15",
@@ -32308,7 +32512,7 @@
           "liddingSpecification": "BS0103-001",
           "liddingName": "알루미늄리드지 (이태리 soleko US 58% 1day)_유광 코팅",
           "productionRequiredQty": 57264,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-28",
           "dueDateTo": "2027-01-28",
@@ -32650,7 +32854,7 @@
           "liddingSpecification": "BS0110-002",
           "liddingName": "알루미늄리드지 (캐나다 PIA 1Day 55% 컬러)_유광 코팅",
           "productionRequiredQty": 80203,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 31,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-20",
@@ -34515,16 +34719,16 @@
           "liddingCode": "BS0115",
           "liddingSpecification": "BS0115-001",
           "liddingName": "알루미늄리드지 (무지-백색_PET12/AL30/CPP100_White 리버스인쇄)",
-          "productionRequiredQty": 9170543,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 9173495,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 8,
           "dueDateFrom": "2026-12-25",
           "dueDateTo": "2027-01-12",
           "categoryQuantities": {
-            "해외": 6264510,
+            "해외": 6267094,
             "PB": 0,
             "국내": 0,
-            "안전재고": 2906033
+            "안전재고": 2906401
           },
           "salesOrders": [
             {
@@ -86581,7 +86785,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 3921
+              "productionRequiredQty": 3971
             },
             {
               "pCode": "P1190",
@@ -86593,7 +86797,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 131
+              "productionRequiredQty": 231
             },
             {
               "pCode": "P1190",
@@ -86617,7 +86821,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 17709
+              "productionRequiredQty": 17759
             },
             {
               "pCode": "P1190",
@@ -86629,7 +86833,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 21142
+              "productionRequiredQty": 21192
             },
             {
               "pCode": "P1190",
@@ -86641,7 +86845,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 17850
+              "productionRequiredQty": 18000
             },
             {
               "pCode": "P1190",
@@ -86653,7 +86857,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 12541
+              "productionRequiredQty": 12642
             },
             {
               "pCode": "P1190",
@@ -86665,7 +86869,19 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 5198
+              "productionRequiredQty": 5298
+            },
+            {
+              "pCode": "P1190",
+              "demandType": "해외",
+              "demandCategory": "해외",
+              "demandId": "해외_R202611110002_2_37",
+              "salesOrderNo": "R202611110002",
+              "sequence": 2,
+              "initial": "해외",
+              "customerName": "",
+              "dueDate": "2026-12-25",
+              "productionRequiredQty": 30
             },
             {
               "pCode": "P1190",
@@ -86677,7 +86893,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 13089
+              "productionRequiredQty": 13265
             },
             {
               "pCode": "P1190",
@@ -86701,7 +86917,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-25",
-              "productionRequiredQty": 161
+              "productionRequiredQty": 261
             },
             {
               "pCode": "P1190",
@@ -86941,7 +87157,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 27375
+              "productionRequiredQty": 27425
             },
             {
               "pCode": "P1190",
@@ -86977,7 +87193,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 24510
+              "productionRequiredQty": 24560
             },
             {
               "pCode": "P1190",
@@ -87037,7 +87253,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 38102
+              "productionRequiredQty": 38227
             },
             {
               "pCode": "P1190",
@@ -87085,7 +87301,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 25038
+              "productionRequiredQty": 25133
             },
             {
               "pCode": "P1190",
@@ -87109,7 +87325,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 11808
+              "productionRequiredQty": 11933
             },
             {
               "pCode": "P1190",
@@ -87121,7 +87337,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 9153
+              "productionRequiredQty": 9304
             },
             {
               "pCode": "P1190",
@@ -87133,7 +87349,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 6168
+              "productionRequiredQty": 6268
             },
             {
               "pCode": "P1190",
@@ -87145,7 +87361,19 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 8731
+              "productionRequiredQty": 8983
+            },
+            {
+              "pCode": "P1190",
+              "demandType": "해외",
+              "demandCategory": "해외",
+              "demandId": "해외_R202611090004_1_46",
+              "salesOrderNo": "R202611090004",
+              "sequence": 1,
+              "initial": "해외",
+              "customerName": "",
+              "dueDate": "2026-12-31",
+              "productionRequiredQty": 50
             },
             {
               "pCode": "P1190",
@@ -87169,7 +87397,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 8937
+              "productionRequiredQty": 9088
             },
             {
               "pCode": "P1190",
@@ -87181,7 +87409,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 9716
+              "productionRequiredQty": 9792
             },
             {
               "pCode": "P1190",
@@ -87205,7 +87433,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 14356
+              "productionRequiredQty": 14507
             },
             {
               "pCode": "P1190",
@@ -87217,7 +87445,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 8168
+              "productionRequiredQty": 8269
             },
             {
               "pCode": "P1190",
@@ -87229,7 +87457,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 5429
+              "productionRequiredQty": 5529
             },
             {
               "pCode": "P1190",
@@ -87241,7 +87469,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 2689
+              "productionRequiredQty": 2714
             },
             {
               "pCode": "P1190",
@@ -87253,7 +87481,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 1729
+              "productionRequiredQty": 1779
             },
             {
               "pCode": "P1190",
@@ -87265,7 +87493,7 @@
               "initial": "해외",
               "customerName": "",
               "dueDate": "2026-12-31",
-              "productionRequiredQty": 1820
+              "productionRequiredQty": 1845
             },
             {
               "pCode": "P1190",
@@ -88705,7 +88933,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 385
+              "productionRequiredQty": 401
             },
             {
               "pCode": "P1025",
@@ -88729,7 +88957,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 33862
+              "productionRequiredQty": 33892
             },
             {
               "pCode": "P1025",
@@ -88753,7 +88981,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 28244
+              "productionRequiredQty": 28274
             },
             {
               "pCode": "P1025",
@@ -88777,7 +89005,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 17986
+              "productionRequiredQty": 17991
             },
             {
               "pCode": "P1025",
@@ -88801,7 +89029,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 3199
+              "productionRequiredQty": 3239
             },
             {
               "pCode": "P1025",
@@ -88849,7 +89077,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 28819
+              "productionRequiredQty": 28910
             },
             {
               "pCode": "P1025",
@@ -88861,7 +89089,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 68
+              "productionRequiredQty": 73
             },
             {
               "pCode": "P1025",
@@ -98437,7 +98665,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 4574
+              "productionRequiredQty": 4725
             },
             {
               "pCode": "P1190",
@@ -98506,7 +98734,7 @@
           "liddingSpecification": "BS0121-002",
           "liddingName": "알루미늄리드지 (일본 sincere FAP 1D 38% UV)_유광 코팅",
           "productionRequiredQty": 11022,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-02-01",
@@ -98656,7 +98884,7 @@
           "liddingSpecification": "BS0126-002",
           "liddingName": "알루미늄리드지 (일본 From eyes Eyecloset UV)_무광 코팅",
           "productionRequiredQty": 15003,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-03-01",
           "dueDateTo": "2027-03-01",
@@ -98782,7 +99010,7 @@
           "liddingSpecification": "BS0132-002",
           "liddingName": "알루미늄리드지 (Iris Toric 헤일로 브라운)_유광 코팅",
           "productionRequiredQty": 1299,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2026-12-25",
           "dueDateTo": "2026-12-25",
@@ -98824,7 +99052,7 @@
           "liddingSpecification": "BS0133-002",
           "liddingName": "알루미늄리드지 (Iris Toric 헤일로 그레이)_유광 코팅",
           "productionRequiredQty": 9771,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2026-12-25",
           "dueDateTo": "2026-12-25",
@@ -98938,7 +99166,7 @@
           "liddingSpecification": "BS0145-001",
           "liddingName": "알루미늄리드지 (일본 PIA 1day 38% mimuco)_유광 코팅",
           "productionRequiredQty": 5302,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 4,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -99028,7 +99256,7 @@
           "liddingSpecification": "BS0149-002",
           "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day)_무광 코팅",
           "productionRequiredQty": 472017,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 7,
           "dueDateFrom": "2026-12-24",
           "dueDateTo": "2027-01-12",
@@ -100474,7 +100702,7 @@
           "liddingSpecification": "BS0150-001",
           "liddingName": "알루미늄리드지 (일본 ANW Dopewink 1D 리드지)_유광 코팅",
           "productionRequiredQty": 6660,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-02-09",
           "dueDateTo": "2027-02-09",
@@ -100588,7 +100816,7 @@
           "liddingSpecification": "BS0154-001",
           "liddingName": "알루미늄리드지 (공용 Alcon Freshlook)_유광 코팅",
           "productionRequiredQty": 86571,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-15",
           "dueDateTo": "2027-01-31",
@@ -101074,7 +101302,7 @@
           "liddingSpecification": "BS0159-002",
           "liddingName": "알루미늄리드지 (Bioxifilcon A Daily 공용 리드지)_무광 코팅",
           "productionRequiredQty": 23953,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-03-10",
@@ -101212,7 +101440,7 @@
           "liddingSpecification": "BS0176-001",
           "liddingName": "알루미늄리드지 (일본 sincere ITFA 1D 38% UV)_유광 코팅",
           "productionRequiredQty": 6266,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-20",
@@ -101350,7 +101578,7 @@
           "liddingSpecification": "BS0178-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 1Day_Clear)_무광 코팅",
           "productionRequiredQty": 428331,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2026-12-24",
           "dueDateTo": "2027-01-12",
@@ -101800,7 +102028,7 @@
           "liddingSpecification": "BS0182-001",
           "liddingName": "알루미늄리드지 (다비치렌즈 Mersee Choco)_무광 코팅",
           "productionRequiredQty": 3244,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-15",
           "dueDateTo": "2027-01-15",
@@ -101890,7 +102118,7 @@
           "liddingSpecification": "BS0183-001",
           "liddingName": "알루미늄리드지 (다비치렌즈 Mersee Brown)_무광 코팅",
           "productionRequiredQty": 1217,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-15",
           "dueDateTo": "2027-01-15",
@@ -101932,7 +102160,7 @@
           "liddingSpecification": "BS0187-001",
           "liddingName": "알루미늄리드지 (중국 법인_JEWEL MOON 1D Color)_유광 코팅",
           "productionRequiredQty": 45675,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-12",
@@ -102154,7 +102382,7 @@
           "liddingSpecification": "BS0192-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_Toric)_무광 코팅",
           "productionRequiredQty": 62467,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2026-12-24",
           "dueDateTo": "2027-01-12",
@@ -102388,7 +102616,7 @@
           "liddingSpecification": "BS0193-002",
           "liddingName": "알루미늄리드지 (태국 MG Medical Group SISSE ONE DAY MINI JEJE BRONZE)_무광 코팅",
           "productionRequiredQty": 26104,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-02-08",
           "dueDateTo": "2027-02-08",
@@ -102502,7 +102730,7 @@
           "liddingSpecification": "BS0204-002",
           "liddingName": "알루미늄리드지 (OSC DYE 원데이 리드지)_유광코팅",
           "productionRequiredQty": 315420,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-12",
@@ -102808,7 +103036,7 @@
           "liddingSpecification": "BS0205-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% mimuco Toric리드지)_유광코팅",
           "productionRequiredQty": 196,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -102838,7 +103066,7 @@
           "liddingSpecification": "BS0214-001",
           "liddingName": "알루미늄리드지 (Bella 리뉴얼 원데이 리드지(아랍))_유광코팅",
           "productionRequiredQty": 171821,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 7,
           "dueDateFrom": "2027-01-08",
           "dueDateTo": "2027-01-31",
@@ -103216,7 +103444,7 @@
           "liddingSpecification": "BS0215-001",
           "liddingName": "알루미늄리드지 (Hioxifilcon A Daily 공용 리드지)_무광 코팅",
           "productionRequiredQty": 21116,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-18",
           "dueDateTo": "2027-01-18",
@@ -103342,7 +103570,7 @@
           "liddingSpecification": "BS0219-001",
           "liddingName": "알루미늄리드지 (한국_하파크리스틴(1M) 핑크 중사각 인쇄 리드지)_유광코팅",
           "productionRequiredQty": 988,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-18",
           "dueDateTo": "2027-01-18",
@@ -103516,7 +103744,7 @@
           "liddingSpecification": "BS0226-001",
           "liddingName": "알루미늄리드지 (이탈리아 Marshal SiHy 1Day 리드지)",
           "productionRequiredQty": 1223,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-12",
@@ -103582,7 +103810,7 @@
           "liddingSpecification": "BS0228-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 1Day Toric_Clear)_유광 코팅",
           "productionRequiredQty": 3570,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2026-12-27",
           "dueDateTo": "2026-12-27",
@@ -103768,7 +103996,7 @@
           "liddingSpecification": "BS0231-001",
           "liddingName": "알루미늄리드지(윙크컴퍼니 Winc Clear 1Day)_유광 코팅",
           "productionRequiredQty": 3079,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-20",
@@ -103846,7 +104074,7 @@
           "liddingSpecification": "BS0238-001",
           "liddingName": "알루미늄리드지 (ANW_1D 55% OvE Toric리드지)",
           "productionRequiredQty": 103,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -103876,7 +104104,7 @@
           "liddingSpecification": "BS0243-001",
           "liddingName": "알루미늄리드지 (영국 FGC SiHy 1Day 리드지)",
           "productionRequiredQty": 958598,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-10",
           "dueDateTo": "2027-01-12",
@@ -104410,7 +104638,7 @@
           "liddingSpecification": "BS0261-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% Resay 리드지)",
           "productionRequiredQty": 1155673,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 9,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-31",
@@ -108136,7 +108364,7 @@
           "liddingSpecification": "BS0263-001",
           "liddingName": "알루미늄리드지 (영국 FGC SiHy 1Day MF 리드지)",
           "productionRequiredQty": 297965,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-10",
           "dueDateTo": "2027-01-12",
@@ -108561,8 +108789,8 @@
           "liddingCode": "BS0273",
           "liddingSpecification": "BS0273-001",
           "liddingName": "알루미늄리드지 (Bella 리뉴얼 원데이 리드지(사우디))",
-          "productionRequiredQty": 30279,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 30269,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-12",
@@ -108570,7 +108798,7 @@
             "해외": 0,
             "PB": 0,
             "국내": 0,
-            "안전재고": 30279
+            "안전재고": 30269
           },
           "salesOrders": [
             {
@@ -108895,7 +109123,7 @@
               "initial": "안전(해외)",
               "customerName": "",
               "dueDate": "2027-01-12",
-              "productionRequiredQty": 912
+              "productionRequiredQty": 902
             },
             {
               "pCode": "P1347",
@@ -108928,7 +109156,7 @@
           "liddingSpecification": "BS0279-001",
           "liddingName": "알루미늄리드지 (일본 HAPA(PIA) 1D 55% Sugar High Kristin)",
           "productionRequiredQty": 18982,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -108994,7 +109222,7 @@
           "liddingSpecification": "BS0280-001",
           "liddingName": "알루미늄리드지 (일본 HAPA(PIA) 1D 55% Sugar High Kristin Plus)",
           "productionRequiredQty": 12372,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -109060,7 +109288,7 @@
           "liddingSpecification": "BS0281-001",
           "liddingName": "알루미늄리드지 (일본 HAPA(PIA) 1D 38% First Love Kristin)",
           "productionRequiredQty": 649,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -109114,7 +109342,7 @@
           "liddingSpecification": "BS0282-001",
           "liddingName": "알루미늄리드지 (체코 Alensa metha1day color 리드지)",
           "productionRequiredQty": 31873,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 5,
           "dueDateFrom": "2027-01-22",
           "dueDateTo": "2027-01-22",
@@ -110656,7 +110884,7 @@
           "liddingSpecification": "BS0286-001",
           "liddingName": "알루미늄리드지 (하파크리스틴_1Day Color)_14.5 유광 코팅",
           "productionRequiredQty": 87794,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2026-12-24",
           "dueDateTo": "2027-02-02",
@@ -111058,7 +111286,7 @@
           "liddingSpecification": "BS0290-001",
           "liddingName": "알루미늄리드지 (태국 MG Medical Group_SISSE ONE DAY_Marie_Little Lady 리드지)",
           "productionRequiredQty": 76709,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-02-08",
           "dueDateTo": "2027-02-08",
@@ -111304,7 +111532,7 @@
           "liddingSpecification": "BS0300-001",
           "liddingName": "알루미늄리드지 (이탈리아 Esoform SiHy 1Day 리드지)",
           "productionRequiredQty": 3968,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-12",
@@ -111370,7 +111598,7 @@
           "liddingSpecification": "BS0311-001",
           "liddingName": "알루미늄리드지 (태국 MG Medical Group_SISSE ONE DAY_PoPo Milk Tea 리드지)",
           "productionRequiredQty": 40174,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-02-08",
           "dueDateTo": "2027-02-08",
@@ -111564,11 +111792,401 @@
           ]
         },
         {
+          "liddingCode": "BS0312",
+          "liddingSpecification": "BS0312-001",
+          "liddingName": "알루미늄리드지 (태국 MG Medical Group_SISSE ONE DAY_PoPo Ceylon 리드지)",
+          "productionRequiredQty": 136857,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
+          "linkedPCodeCount": 1,
+          "dueDateFrom": "2027-02-08",
+          "dueDateTo": "2027-02-08",
+          "categoryQuantities": {
+            "해외": 136857,
+            "PB": 0,
+            "국내": 0,
+            "안전재고": 0
+          },
+          "salesOrders": [
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_1",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 26357
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_10",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 5576
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_11",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 4562
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_12",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 5069
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_13",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 3041
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_14",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 4055
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_15",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 4055
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_16",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 4055
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_17",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 2534
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_18",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 3548
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_19",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 3041
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_2",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 4562
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_20",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 3548
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_21",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 3548
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_22",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 3548
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_23",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1521
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_24",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1085
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_3",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 5576
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_4",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 6082
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_5",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 5069
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_6",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 10137
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_7",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 7603
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_8",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 7603
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_1_9",
+              "salesOrderNo": "202612290021",
+              "sequence": 1,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 4562
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_2_1",
+              "salesOrderNo": "202612290021",
+              "sequence": 2,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 436
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_2_2",
+              "salesOrderNo": "202612290021",
+              "sequence": 2,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1014
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_2_3",
+              "salesOrderNo": "202612290021",
+              "sequence": 2,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1014
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_2_4",
+              "salesOrderNo": "202612290021",
+              "sequence": 2,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1014
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_2_5",
+              "salesOrderNo": "202612290021",
+              "sequence": 2,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1014
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_2_6",
+              "salesOrderNo": "202612290021",
+              "sequence": 2,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1014
+            },
+            {
+              "pCode": "P1124",
+              "demandType": "이니셜",
+              "demandCategory": "해외",
+              "demandId": "D2024_202612290021_2_7",
+              "salesOrderNo": "202612290021",
+              "sequence": 2,
+              "initial": "D2024",
+              "customerName": "MG Medical Group",
+              "dueDate": "2027-02-08",
+              "productionRequiredQty": 1014
+            }
+          ]
+        },
+        {
           "liddingCode": "BS0313",
           "liddingSpecification": "BS0313-001",
           "liddingName": "알루미늄리드지 (태국 MG Medical Group_SISSE ONE DAY_LiLi Sugar 리드지)",
           "productionRequiredQty": 98331,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-02-08",
           "dueDateTo": "2027-02-08",
@@ -111958,7 +112576,7 @@
           "liddingSpecification": "BS0315-001",
           "liddingName": "알루미늄리드지 (베트남 Calen_CARASE_Contact Lens 1Day 리드지)",
           "productionRequiredQty": 48661,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-25",
           "dueDateTo": "2027-01-25",
@@ -112192,7 +112810,7 @@
           "liddingSpecification": "BS0316-001",
           "liddingName": "알루미늄리드지 (PIA_1M 38% LILMOON 리드지)",
           "productionRequiredQty": 81,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-31",
@@ -112270,7 +112888,7 @@
           "liddingSpecification": "BS0317-001",
           "liddingName": "알루미늄리드지 (PIA_1M 38% MOLAK 리드지)",
           "productionRequiredQty": 8517,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 5,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-31",
@@ -112432,7 +113050,7 @@
           "liddingSpecification": "BS0318-001",
           "liddingName": "알루미늄리드지 (PIA_1M 38% feliamo 리드지)",
           "productionRequiredQty": 543,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-31",
@@ -112474,7 +113092,7 @@
           "liddingSpecification": "BS0334-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Month Micelia)",
           "productionRequiredQty": 146476,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 4,
           "dueDateFrom": "2026-12-23",
           "dueDateTo": "2027-01-12",
@@ -113008,7 +113626,7 @@
           "liddingSpecification": "BS0337-001",
           "liddingName": "알루미늄리드지 (PIA_1M 38% TOPARDS 리드지)",
           "productionRequiredQty": 23688,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 7,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -113338,7 +113956,7 @@
           "liddingSpecification": "BS0341-001",
           "liddingName": "알루미늄리드지 (PIA_1M 38% Melady 리드지)",
           "productionRequiredQty": 43,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -113380,7 +113998,7 @@
           "liddingSpecification": "BS0349-001",
           "liddingName": "알루미늄리드지 (체코 Alensa SiHy M Topvue Air 리드지_SMHL)",
           "productionRequiredQty": 86765,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-22",
@@ -113710,7 +114328,7 @@
           "liddingSpecification": "BS0350-001",
           "liddingName": "알루미늄리드지 (체코 Alensa SiHy M Topvue Premium 리드지_SMHL)",
           "productionRequiredQty": 38669,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-22",
@@ -113992,7 +114610,7 @@
           "liddingSpecification": "BS0353-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% Chapun 리드지)",
           "productionRequiredQty": 750773,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 5,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -114993,13 +115611,13 @@
           "liddingCode": "BS0354",
           "liddingSpecification": "BS0354-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% CoFANCY 리드지)",
-          "productionRequiredQty": 939615,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "productionRequiredQty": 939676,
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 6,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-02-05",
           "categoryQuantities": {
-            "해외": 4105,
+            "해외": 4166,
             "PB": 0,
             "국내": 0,
             "안전재고": 935510
@@ -115015,7 +115633,7 @@
               "initial": "AA1735",
               "customerName": "PIA Co.,Ltd.",
               "dueDate": "2027-01-20",
-              "productionRequiredQty": 823
+              "productionRequiredQty": 843
             },
             {
               "pCode": "P1152",
@@ -116059,7 +116677,7 @@
               "initial": "AA1752",
               "customerName": "PIA Co.,Ltd.",
               "dueDate": "2027-02-05",
-              "productionRequiredQty": 478
+              "productionRequiredQty": 498
             },
             {
               "pCode": "P1330",
@@ -116083,7 +116701,7 @@
               "initial": "AA1752",
               "customerName": "PIA Co.,Ltd.",
               "dueDate": "2027-02-05",
-              "productionRequiredQty": 1148
+              "productionRequiredQty": 1169
             }
           ]
         },
@@ -116092,7 +116710,7 @@
           "liddingSpecification": "BS0355-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% ML 리드지)",
           "productionRequiredQty": 197211,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 6,
           "dueDateFrom": "2027-01-20",
           "dueDateTo": "2027-01-31",
@@ -116758,7 +117376,7 @@
           "liddingSpecification": "BS0356-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% 리본 렌즈 리드지)",
           "productionRequiredQty": 223365,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 3,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -117328,7 +117946,7 @@
           "liddingSpecification": "BS0357-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Month)",
           "productionRequiredQty": 29047,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 18,
           "dueDateFrom": "2026-12-24",
           "dueDateTo": "2026-12-31",
@@ -119554,7 +120172,7 @@
           "liddingSpecification": "BS0358-001",
           "liddingName": "알루미늄리드지 (Clalen Iris Color M)",
           "productionRequiredQty": 78,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2026-12-24",
           "dueDateTo": "2026-12-24",
@@ -119584,7 +120202,7 @@
           "liddingSpecification": "BS0360-001",
           "liddingName": "알루미늄리드지 (Optic Center Adria O2O2 Sph 리드지_SMHL)",
           "productionRequiredQty": 264662,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-15",
@@ -119938,7 +120556,7 @@
           "liddingSpecification": "BS0361-001",
           "liddingName": "알루미늄리드지 (Optic Center Adria O2O2 White 리드지_SMHL)",
           "productionRequiredQty": 34336,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-12",
@@ -120136,7 +120754,7 @@
           "liddingSpecification": "BS0362-001",
           "liddingName": "알루미늄리드지 (Optic Center Adria City 리드지_SMHL)",
           "productionRequiredQty": 30583,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-15",
@@ -120250,7 +120868,7 @@
           "liddingSpecification": "BS0364-001",
           "liddingName": "알루미늄리드지 (일본 Sincere Amazon 1day 55% 리드지)",
           "productionRequiredQty": 1271114,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-31",
@@ -120892,7 +121510,7 @@
           "liddingSpecification": "BS0365-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day Multifocal)",
           "productionRequiredQty": 444016,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2027-01-22",
           "dueDateTo": "2027-01-22",
@@ -121510,7 +122128,7 @@
           "liddingSpecification": "BS0366-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day EverView)",
           "productionRequiredQty": 4632,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 1,
           "dueDateFrom": "2026-12-23",
           "dueDateTo": "2026-12-23",
@@ -121552,7 +122170,7 @@
           "liddingSpecification": "BS0369-001",
           "liddingName": "알루미늄리드지 (브라질 1dayBLISTER SIHY 45 A MONTHLY)",
           "productionRequiredQty": 66258,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-01-12",
           "dueDateTo": "2027-01-20",
@@ -121894,7 +122512,7 @@
           "liddingSpecification": "BS0372-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% MARUMEE 리드지)",
           "productionRequiredQty": 363179,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 5,
           "dueDateFrom": "2027-01-18",
           "dueDateTo": "2027-01-22",
@@ -124228,7 +124846,7 @@
           "liddingSpecification": "BS0381-001",
           "liddingName": "알루미늄리드지 (한국_하파크리스틴(1M)핑크 리드지)_14.5_유광코팅",
           "productionRequiredQty": 87187,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 4,
           "dueDateFrom": "2027-01-10",
           "dueDateTo": "2027-02-02",
@@ -126118,7 +126736,7 @@
           "liddingSpecification": "BS0383-001",
           "liddingName": "알루미늄리드지 (PIA_1D 55% MOLAK 리드지)",
           "productionRequiredQty": 3916118,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 2,
           "dueDateFrom": "2027-02-10",
           "dueDateTo": "2027-02-10",
@@ -127672,7 +128290,7 @@
           "liddingSpecification": "BS0385-001",
           "liddingName": "알루미늄리드지 (Clalen O2O2 Color 1Day_studio 리드지)",
           "productionRequiredQty": 113136,
-          "sourceRefreshedAt": "2026-12-30 14:23:43",
+          "sourceRefreshedAt": "2026-12-31 06:54:45",
           "linkedPCodeCount": 6,
           "dueDateFrom": "2027-01-31",
           "dueDateTo": "2027-01-31",
@@ -129344,7 +129962,7 @@
       ]
     },
     "inventory": {
-      "generatedAt": "2026-12-31T06:37:41+09:00",
+      "generatedAt": "2026-12-31T07:20:43+09:00",
       "snapshotDate": "2026-12-31",
       "warehouseOptions": [
         {
@@ -138889,8 +139507,8 @@
       ]
     },
     "purchase": {
-      "collectedAt": "2026-12-31T06:37:42+09:00",
-      "queryDate": "2026-12-31 06:38",
+      "collectedAt": "2026-12-31T07:20:43+09:00",
+      "queryDate": "2026-12-31 07:21",
       "dateFrom": "2026-10-31",
       "dateTo": "2026-12-31",
       "historyWindow": "recent two months",
@@ -139717,7 +140335,7 @@
       ]
     },
     "bom": {
-      "generatedAt": "2026-12-31T06:37:37+09:00",
+      "generatedAt": "2026-12-31T07:20:38+09:00",
       "sourceSignature": "869549ae9d15d205ceb17f376e04d217fcdf7d7d28b1c112f7c1d12d4710a924",
       "productSourceCount": 1855,
       "bomSourceCount": 31057,
